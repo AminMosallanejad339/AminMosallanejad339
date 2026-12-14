@@ -240,4 +240,21 @@ International Research Collaboration · PhD Opportunities · Computational Life 
 
 <sub>SHIRAZ, IRAN</sub>
 
+## GitHub Analytics
+
+<div align="center">
+
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api?username=AminMosallanejad339&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=AminMosallanejad339&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="95%"
+src="https://github-readme-streak-stats.herokuapp.com/?user=AminMosallanejad339&theme=tokyonight&hide_border=true"/>
+
+</div>
+
 </div>
