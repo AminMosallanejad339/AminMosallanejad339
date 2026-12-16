@@ -31,21 +31,43 @@ My interests connect industrial systems, data-driven process analysis, biotechno
 | **Biotechnology** | Bioprocesses, environmental biotechnology, biological treatment systems |
 | **Bioinformatics — developing focus** | Transcriptomics, multi-omics, metagenomics, reproducible biological data analysis |
 
-## Selected Projects
+## Featured Projects
 
-A selection of engineering, data, and computational biology work.
+Projects are grouped by relevance to my current research and professional direction.
 
-| Project | Area |
+### Bioinformatics & Computational Biology
+
+| Priority | Project | Focus |
+|---|---|---|
+| 1 | [Bacillus subtilis Single-Cell Transcriptomics](https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics) | Single-cell RNA-seq, Scanpy, clustering, marker and pathway analysis |
+| 2 | [GSE10072 Lung Adenocarcinoma Analysis](https://github.com/AminMosallanejad339/GSE10072-Lung-Adenocarcinoma-DE-Analysis) | Reproducible R/Bioconductor differential-expression workflow |
+| 3 | [Krt8 ADI Sensitivity Analysis](https://github.com/AminMosallanejad339/Krt8-ADI-Sensitivity-Analysis) | scRNA-seq clustering sensitivity and annotation robustness |
+
+### Industrial & Environmental Engineering
+
+| Priority | Project | Focus |
+|---|---|---|
+| 1 | [Boiler Efficiency & Anomaly Detection](https://github.com/AminMosallanejad339/boiler-efficiency-anomaly-detection) | Machine learning for industrial performance and sensor anomalies |
+| 2 | [Wastewater Cost Assessment](https://github.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard) | Process economics, CAPEX/OPEX, and sensitivity analysis |
+| 3 | [Clarifier Settling Model](https://github.com/AminMosallanejad339/Clarifier-Settling-Model) | Settling analysis and operator decision support |
+| 4 | [SludgeDry Designer](https://github.com/AminMosallanejad339/SludgeDry-Designer) | Engineering design tool for sludge drying beds |
+
+### Data Engineering & Reproducible Workflows
+
+| Priority | Project | Focus |
+|---|---|---|
+| 1 | [StockETL Automation](https://github.com/AminMosallanejad339/StockETL-Automation) | Airflow 3, Docker, Git synchronization, and ETL orchestration |
+| 2 | [Data Preparation Master Curriculum](https://github.com/AminMosallanejad339/data-prep-curriculum) | Structured reference covering data preparation and MLOps |
+
+### Research & Methods in Development
+
+| Project | Current scope |
 |---|---|
 | [BRQSRF](https://github.com/AminMosallanejad339/BRQSRF) | Proposed framework for bioinformatics research quality and reproducibility |
-| [Bacillus subtilis Single-Cell Transcriptomics](https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics) | Single-cell transcriptomics |
-| [GSE10072 Lung Adenocarcinoma Analysis](https://github.com/AminMosallanejad339/GSE10072-Lung-Adenocarcinoma-DE-Analysis) | Gene-expression and differential-expression analysis |
-| [Krt8 ADI Sensitivity Analysis](https://github.com/AminMosallanejad339/Krt8-ADI-Sensitivity-Analysis) | Computational sensitivity analysis |
-| [Vina Docking Validation](https://github.com/AminMosallanejad339/Vina_Docking_Validation) | Molecular docking validation workflow |
-| [Wastewater Cost Assessment](https://github.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard) | Data-driven wastewater cost assessment |
-| [Boiler Efficiency Anomaly Detection](https://github.com/AminMosallanejad339/boiler-efficiency-anomaly-detection) | Industrial analytics and anomaly detection |
+| [CANT-HYD / HADEG Concordance](https://github.com/AminMosallanejad339/cant-hyd-hadeg-concordance) | Research proposal; benchmark results have not yet been produced |
+| [Vina Docking Validation](https://github.com/AminMosallanejad339/Vina_Docking_Validation) | Reproducible docking workflow; current RMSD result is preliminary and has documented limitations |
 
-<sub>Project scope and maturity vary. BRQSRF is a proposed framework and is not presented as accredited, consensus-approved, or empirically validated.</sub>
+<sub>Project maturity varies. BRQSRF is a proposed framework, not an accredited, consensus-approved, or empirically validated standard. Proposal-stage projects are labelled accordingly.</sub>
 
 ## Technical Toolkit
 
