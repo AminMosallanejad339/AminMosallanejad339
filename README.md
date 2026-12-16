@@ -1,6 +1,6 @@
 <div align="center">
 
-![Amin Mosallanejad — professional and research banner](banner.png)
+![Amin Mosallanejad — cinematic animated research banner](banner.gif)
 
 # Amin Mosallanejad
 
