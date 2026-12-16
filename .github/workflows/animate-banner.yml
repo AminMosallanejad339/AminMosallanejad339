@@ -4,7 +4,7 @@ on:
   push:
     paths:
       - "banner.png"
-      - "scripts/animate_banner.py"
+      - "scripts/animate_banner.py"\n      - "README.md"
       - ".github/workflows/animate-banner.yml"
   workflow_dispatch:
 
