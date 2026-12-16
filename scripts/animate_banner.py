@@ -1,24 +1,30 @@
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 OUTPUT = "intro.gif"
-W, H = 1200, 300
-HOLD_FRAMES = 28       # 2.8 seconds per message
-TRANSITION_FRAMES = 10 # gentle cross-fade between messages
-FRAME_MS = 100
-NEON = (100, 255, 190)
-BG_TOP = (5, 12, 24)
-BG_BOTTOM = (8, 28, 38)
+W, H = 1200, 270
+FRAME_MS = 105
+CHAR_STEP_FRAMES = 2       # slow, readable character-by-character reveal
+HOLD_FRAMES = 16           # pause after each complete line
+TRANSITION_FRAMES = 7
+BG_TOP = (4, 10, 22)
+BG_BOTTOM = (7, 27, 35)
+NEON = (112, 255, 202)
+WHITE = (218, 235, 239)
+MUTED = (105, 154, 158)
 
-font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+FONT_REGULAR = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+FONT_MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 try:
-    title_font = ImageFont.truetype(font_path, 54)
-    body_font = ImageFont.truetype(font_path, 29)
+    headline_font = ImageFont.truetype(FONT_REGULAR, 34)
+    subtitle_font = ImageFont.truetype(FONT_REGULAR, 19)
+    micro_font = ImageFont.truetype(FONT_MONO, 12)
 except OSError:
-    title_font = ImageFont.load_default()
-    body_font = ImageFont.load_default()
+    headline_font = ImageFont.load_default()
+    subtitle_font = ImageFont.load_default()
+    micro_font = ImageFont.load_default()
 
 scenes = [
-    ("HELLO, I'M AMIN MOSALLANEJAD", "A multidisciplinary engineer and data professional"),
+    ("HELLO, I'M AMIN MOSALLANEJAD", "Interdisciplinary engineer • Data professional"),
     ("CHEMICAL ENGINEERING  •  BIOTECHNOLOGY", "An interdisciplinary academic foundation"),
     ("17+ YEARS OF INDUSTRIAL EXPERIENCE", "Utility operations • Process engineering • South Pars"),
     ("DATA SCIENCE  •  DATA ENGINEERING", "Turning complex operational data into insight"),
@@ -26,7 +32,6 @@ scenes = [
     ("OPEN TO GLOBAL OPPORTUNITIES", "Research collaboration • Engineering • Data roles"),
 ]
 
-# Build the dark cinematic background once; only the light sweep moves.
 background = Image.new("RGB", (W, H))
 bg_draw = ImageDraw.Draw(background)
 for y in range(H):
@@ -34,57 +39,80 @@ for y in range(H):
     color = tuple(round(BG_TOP[k] * (1 - t) + BG_BOTTOM[k] * t) for k in range(3))
     bg_draw.line((0, y, W, y), fill=color)
 
-def render_scene(headline, subtitle, phase):
+def base_frame():
     frame = background.convert("RGBA")
-    accents = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ad = ImageDraw.Draw(accents)
-    ad.rounded_rectangle((56, 34, W-56, H-34), radius=22,
-                         outline=(75, 235, 180, 90), width=2)
-    x = int(80 + phase * (W - 160))
-    ad.line((x-90, 36, x+90, 36), fill=(90, 255, 195, 190), width=3)
-    frame = Image.alpha_composite(frame, accents.filter(ImageFilter.GaussianBlur(1.2)))
+    decor = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(decor)
+    d.rounded_rectangle((38, 24, W - 38, H - 24), radius=20,
+                        outline=(65, 190, 160, 65), width=1)
+    d.line((72, 25, 250, 25), fill=(100, 255, 195, 115), width=2)
+    d.line((W - 250, H - 25, W - 72, H - 25), fill=(100, 255, 195, 75), width=2)
+    return Image.alpha_composite(frame, decor)
 
+def make_frame(headline, subtitle, progress, cursor=True):
+    frame = base_frame()
     draw = ImageDraw.Draw(frame)
-    font = title_font
-    box = draw.textbbox((0, 0), headline, font=font)
-    if box[2] - box[0] > W - 140:
-        font = ImageFont.truetype(font_path, max(24, int(54 * (W - 140) / (box[2] - box[0]))))
-    box = draw.textbbox((0, 0), headline, font=font)
-    tx = (W - (box[2] - box[0])) // 2
-    ty = 92
+    visible = headline
+    box = draw.textbbox((0, 0), visible, font=headline_font)
+    while box[2] - box[0] > W - 150 and len(visible) > 4:
+        visible = visible[:-1]
+        box = draw.textbbox((0, 0), visible, font=headline_font)
+    x = (W - (box[2] - box[0])) // 2
+    y = 82
 
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     gd = ImageDraw.Draw(glow)
-    gd.text((tx, ty), headline, font=font, fill=(70, 255, 180, 170),
-            stroke_width=2, stroke_fill=(70, 255, 180, 110))
-    frame = Image.alpha_composite(frame, glow.filter(ImageFilter.GaussianBlur(10)))
+    gd.text((x, y), visible, font=headline_font,
+            fill=(90, 255, 195, 180), stroke_width=1,
+            stroke_fill=(90, 255, 195, 120))
+    frame = Image.alpha_composite(frame, glow.filter(ImageFilter.GaussianBlur(8)))
     draw = ImageDraw.Draw(frame)
-    draw.text((tx, ty), headline, font=font, fill=NEON)
+    draw.text((x, y), visible, font=headline_font, fill=NEON)
 
-    sb = draw.textbbox((0, 0), subtitle, font=body_font)
+    if cursor:
+        cursor_x = min(x + (box[2] - box[0]) + 5, W - 78)
+        draw.rounded_rectangle((cursor_x, y + 8, cursor_x + 2, y + 43),
+                               radius=1, fill=(150, 255, 220, 230))
+
+    sb = draw.textbbox((0, 0), subtitle, font=subtitle_font)
     sx = (W - (sb[2] - sb[0])) // 2
-    draw.text((sx, 184), subtitle, font=body_font, fill=(220, 238, 242))
-    draw.rounded_rectangle((180, 238, W-180, 242), radius=2, fill=(30, 65, 72))
-    cursor = int(180 + (W - 360) * phase)
-    draw.rounded_rectangle((180, 238, cursor, 242), radius=2, fill=NEON)
+    draw.text((sx, 151), subtitle, font=subtitle_font, fill=WHITE)
+
+    # Minimal progress line, with a soft luminous leading edge.
+    left, right, py = 180, W - 180, 218
+    draw.rounded_rectangle((left, py, right, py + 2), radius=1, fill=(35, 67, 72))
+    px = int(left + (right - left) * max(0.0, min(1.0, progress)))
+    draw.rounded_rectangle((left, py, max(left + 1, px), py + 2),
+                           radius=1, fill=NEON)
+    draw.text((left, 232), "AMIN MOSALLANEJAD  /  PROFILE", font=micro_font, fill=MUTED)
+    draw.text((right - 62, 232), "INTRO", font=micro_font, fill=MUTED)
     return frame.convert("RGB")
 
-scene_images = [
-    [render_scene(head, sub, i / (HOLD_FRAMES - 1)) for i in range(HOLD_FRAMES)]
-    for head, sub in scenes
-]
+def reveal_frames(headline, subtitle, scene_index):
+    # Reveal text character by character, retaining spaces so words flow naturally.
+    frames = []
+    total = max(1, len(headline))
+    for end in range(1, total + 1):
+        visible = headline[:end]
+        progress = (scene_index + end / total) / len(scenes)
+        frame = make_frame(visible, subtitle, progress, cursor=(end < total))
+        frames.extend([frame] * CHAR_STEP_FRAMES)
+    final = make_frame(headline, subtitle, (scene_index + 1) / len(scenes), cursor=False)
+    frames.extend([final] * HOLD_FRAMES)
+    return frames
 
 frames = []
-frames.extend(scene_images[0])
-for idx in range(1, len(scene_images)):
-    previous = scene_images[idx - 1][-1]
-    current = scene_images[idx][0]
-    for step in range(1, TRANSITION_FRAMES + 1):
-        alpha = step / (TRANSITION_FRAMES + 1)
-        frames.append(Image.blend(previous, current, alpha))
-    frames.extend(scene_images[idx])
+for idx, (headline, subtitle) in enumerate(scenes):
+    current = reveal_frames(headline, subtitle, idx)
+    if frames:
+        previous = frames[-1]
+        first = current[0]
+        for step in range(1, TRANSITION_FRAMES + 1):
+            alpha = step / (TRANSITION_FRAMES + 1)
+            frames.append(Image.blend(previous, first, alpha))
+    frames.extend(current)
 
-# Keep the animation compact while preserving smooth cross-fades.
-frames = [im.quantize(colors=128, method=Image.Quantize.MEDIANCUT) for im in frames]
+# Palette conversion keeps the animated introduction suitable for a GitHub README.
+frames = [im.quantize(colors=96, method=Image.Quantize.MEDIANCUT) for im in frames]
 frames[0].save(OUTPUT, save_all=True, append_images=frames[1:],
                duration=FRAME_MS, loop=0, optimize=True, disposal=2)
