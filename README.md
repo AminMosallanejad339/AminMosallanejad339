@@ -71,22 +71,28 @@ Projects are grouped by relevance to my current research and professional direct
 
 ## Technical Toolkit
 
-- **Programming & analytics:** Python, R, SQL, Pandas, NumPy, scikit-learn
-- **Data workflows:** ETL concepts, workflow orchestration, Linux, Git
+- **Programming & analytics:** Python, R, SQL, scikit-learn, Tableau, SAS Enterprise Miner
+- **Data workflows:** SQL, data preparation, reproducible workflows
 - **Industrial engineering:** Utility systems, boilers, water treatment, wastewater treatment, process monitoring
 - **Research interests:** Bioinformatics, transcriptomics, multi-omics, metagenomics, computational biology
 
 ## Education
 
-- **MSc, Data Science and Business Analytics (Data Engineering)** — Asia Pacific University / De Montfort University
-- **MSc, Chemical Engineering (Biotechnology)**
-- **BSc, Chemical Engineering (Petroleum Refining)**
+- **MSc, Data Science and Business Analytics (Data Engineering)** — Asia Pacific University (APU), Malaysia (2024–2025; GPA: 3.7/4.0)
+- **MSc, Chemical Engineering (Biotechnology)** — Islamic Azad University, Quchan Branch (2013–2016; GPA: 18.14/20)
+- **BSc, Chemical Engineering (Petroleum Refining)** — Islamic Azad University, Gachsaran Branch (1998–2003)
 
 ## Professional Experience
 
 **South Pars Gas Complex · 2007–2024**
 
 More than 17 years across utility operations and control-room responsibilities, progressing to Senior Utility Engineer. Experience includes industrial utilities, boiler and water systems, wastewater treatment, desalination, process monitoring, troubleshooting, and operational performance.
+
+## Professional Development
+
+- National Bioinformatics Training Program — Biocan / IRBIOINF (2024–present; in progress)
+- Python in Bioinformatics — University of Tehran (2023)
+- Advanced Data Engineering — Sharif University of Technology (2023)
 
 ## Research & Collaboration
 
