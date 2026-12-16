@@ -40,6 +40,7 @@ frames[0].save(OUTPUT, save_all=True, append_images=frames[1:],
 
 
 # Build a separate animated introduction strip for the profile README.
+# The intro uses neon typography and a sequential cinematic message reveal.
 INTRO_OUTPUT = "intro.gif"
 CW, CH = 1200, 300
 INTRO_FRAMES = 72
