@@ -1,5 +1,7 @@
 <div align="center">
 
+![Amin Mosallanejad — professional and research banner](banner.png)
+
 # Amin Mosallanejad
 
 **Chemical Engineer · Biotechnology · Data Science & Data Engineering**
