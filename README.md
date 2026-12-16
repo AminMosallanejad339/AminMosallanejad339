@@ -86,7 +86,7 @@ Projects are grouped by relevance to my current research and professional direct
 
 **South Pars Gas Complex · 2007–2024**
 
-More than 17 years across utility operations and control-room responsibilities, progressing to Senior Utility Engineer. Experience includes industrial utilities, boiler and water systems, wastewater treatment, desalination, process monitoring, troubleshooting, and operational performance.
+**Senior Utility Engineer · Phase 19 (2017–2024)**\n\n**Utility Supervisor / Senior Control Room Operator / Senior Field Operator · Phases 6, 7 and 8 (2007–2017)**\n\nExperience includes 185-ton/hour water-tube boilers, low-NOx burners, boiler feedwater chemical passivation, cryogenic nitrogen production, seawater intake, MED-TVC desalination, ion exchange, potable water, wastewater oil recovery, aeration, trickling filters, Yokogawa DCS, troubleshooting, performance testing, HSE and Permit to Work activities.
 
 ## Professional Development
 
