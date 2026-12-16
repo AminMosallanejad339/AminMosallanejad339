@@ -44,7 +44,7 @@ frames[0].save(OUTPUT, save_all=True, append_images=frames[1:],
 INTRO_OUTPUT = "intro.gif"
 CW, CH = 1200, 300
 INTRO_FRAMES = 72
-HOLD = 12
+HOLD = 20
 NEON = (100, 255, 190)
 BG_TOP = (5, 12, 24)
 BG_BOTTOM = (8, 28, 38)
@@ -119,4 +119,4 @@ for scene_index, (headline, subtitle) in enumerate(scenes):
         intro_frames.append(frame.convert("RGB").quantize(colors=128, method=Image.Quantize.MEDIANCUT))
 
 intro_frames[0].save(INTRO_OUTPUT, save_all=True, append_images=intro_frames[1:],
-                     duration=95, loop=0, optimize=True, disposal=2)
+                     duration=125, loop=0, optimize=True, disposal=2)
