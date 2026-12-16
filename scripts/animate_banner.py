@@ -71,12 +71,11 @@ intro_frames = []
 for scene_index, (headline, subtitle) in enumerate(scenes):
     for step in range(HOLD):
         frame = Image.new("RGB", (CW, CH))
-        px = frame.load()
+        draw_bg = ImageDraw.Draw(frame)
         for y in range(CH):
             t = y / max(1, CH - 1)
             col = tuple(round(BG_TOP[k] * (1-t) + BG_BOTTOM[k] * t) for k in range(3))
-            for x in range(CW):
-                px[x, y] = col
+            draw_bg.line((0, y, CW, y), fill=col)
 
         # Subtle moving neon light line and restrained frame accents.
         overlay = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
