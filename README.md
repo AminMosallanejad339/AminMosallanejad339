@@ -39,7 +39,7 @@ Projects are grouped by relevance to my current research and professional direct
 
 | Priority | Project | Focus |
 |---|---|---|
-| 1 | [Bacillus subtilis Single-Cell Transcriptomics](https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics) | Single-cell RNA-seq, Scanpy, clustering, marker and pathway analysis |
+| 1 | [Bacillus subtilis Single-Cell Transcriptomics](https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics) · [DOI: 10.5281/zenodo.25483629](https://doi.org/10.5281/zenodo.25483629) | Single-cell RNA-seq, Scanpy, clustering, marker and pathway analysis |
 | 2 | [GSE10072 Lung Adenocarcinoma Analysis](https://github.com/AminMosallanejad339/GSE10072-Lung-Adenocarcinoma-DE-Analysis) | Reproducible R/Bioconductor differential-expression workflow |
 | 3 | [Krt8 ADI Sensitivity Analysis](https://github.com/AminMosallanejad339/Krt8-ADI-Sensitivity-Analysis) | scRNA-seq clustering sensitivity and annotation robustness |
 
