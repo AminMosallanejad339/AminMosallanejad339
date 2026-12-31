@@ -1,6 +1,5 @@
 <div align="center">
 
-![Amin Mosallanejad — portfolio banner](banner2.png)
 ![Amin Mosallanejad Banner](assets/banner.gif)
 
 # AMIN MOSALLANEJAD
