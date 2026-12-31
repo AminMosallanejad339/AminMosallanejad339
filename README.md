@@ -1,14 +1,12 @@
 <div align="center">
 
-![Amin Mosallanejad — professional portfolio banner](banner2.png)
-
-![Amin Mosallanejad — animated introduction](intro.gif)
+![Amin Mosallanejad — portfolio banner](banner2.png)
 
 # AMIN MOSALLANEJAD
 
-### Chemical & Industrial Engineering · Data Science · Biotechnology · Computational Biology
+### Industrial & Chemical Engineering · Data Science · Computational Biology
 
-**Connecting industrial experience, data-driven engineering, and computational research.**
+**Bridging industrial systems, data-driven engineering, and computational life sciences.**
 
 [LinkedIn](https://www.linkedin.com/in/amin-mosallanejad) · [Portfolio](https://aminmosallanejad339.github.io) · [Email](mailto:mosallanejadamin1400@gmail.com)
 
@@ -16,185 +14,186 @@
 
 ---
 
-## About Me
+## Professional Snapshot
 
-I am an interdisciplinary engineer and data professional with an academic background spanning **Chemical Engineering, Biotechnology, and Data Science**, supported by more than **17 years of industrial experience** in gas processing, utility systems, and process operations.
+Interdisciplinary engineer and data professional with academic training in **Chemical Engineering (Petroleum Refining), Chemical Engineering (Biotechnology), and Data Science & Business Analytics (Data Engineering)**, combined with **17+ years of industrial experience** at South Pars Gas Complex.
 
-My professional journey combines hands-on industrial engineering with analytical and computational problem-solving. Over time, my interests have expanded from industrial process performance and environmental systems to data engineering, machine learning, and computational life sciences.
+My work connects three complementary areas:
 
-I use this GitHub profile as a **comprehensive portfolio of that journey** — bringing together engineering applications, analytical tools, data workflows, and biological research projects.
+- **Industrial & environmental engineering:** utilities, boilers, water and wastewater treatment, process monitoring, and operational problem-solving.
+- **Data science & engineering:** Python, R, SQL, machine learning, ETL, workflow orchestration, and analytical applications.
+- **Computational life sciences:** transcriptomics, single-cell analysis, multi-omics, metagenomics, and reproducible bioinformatics.
 
-My current interests include:
+I use this profile as a curated portfolio. The projects below are selected for their technical substance, documented methods, visible outputs, and relevance to research or industry. Project maturity varies; exploratory work and its limitations are identified in the individual repositories.
 
-- Applying data science and machine learning to industrial and environmental systems.
-- Developing reliable data pipelines and reproducible analytical workflows.
-- Exploring transcriptomics, single-cell analysis, multi-omics, and metagenomics.
-- Connecting engineering principles with computational and interdisciplinary research.
+## Featured Projects
 
-I value practical engineering, transparent methodology, reproducibility, and evidence-based conclusions. Project maturity varies, and research-stage work is identified accordingly.
+The portfolio is organized by the problems addressed—not by chronology or repository creation date. These six projects are the best starting points for reviewers.
 
-## Professional Areas
+### A. Computational Biology & Research
 
-| Area | Focus |
-|---|---|
-| **Chemical & Industrial Engineering** | Process engineering, utility systems, boilers, water treatment, wastewater treatment, operational performance |
-| **Data Science & Machine Learning** | Data analysis, predictive modeling, anomaly detection, analytical applications |
-| **Data Engineering** | ETL workflows, orchestration, data preparation, Docker-based environments, reproducibility |
-| **Biotechnology & Environmental Systems** | Biological treatment processes, environmental biotechnology, bioprocess-related applications |
-| **Bioinformatics & Computational Biology** | Transcriptomics, single-cell analysis, multi-omics, metagenomics, computational research |
+#### 1. [Bacillus subtilis — Single-Cell Transcriptomics](https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics)
+**Single-cell RNA-seq · Scanpy · Leiden clustering · Functional pathway analysis**
+
+Analysis of bacterial transcriptional heterogeneity using public single-cell data. The workflow identifies an Iol-high subpopulation and evaluates clustering stability across resolutions.
+
+**Selected reported results:** 24,702 cells after quality control; 763 cells in the Iol-high population; minimum pairwise Jaccard similarity of 0.9922.
+
+![UMAP Leiden clusters from the Bacillus subtilis single-cell analysis](https://raw.githubusercontent.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics/main/figures/M14_UMAP_leiden.png)
+
+#### 2. [TCGA-LAML — Integrative Multi-Omics Analysis](https://github.com/AminMosallanejad339/TCGA_LAML_Multiomics)
+**RNA-seq · DNA methylation · Survival analysis · Bootstrap · Streamlit**
+
+A reproducible computational analysis integrating transcriptomic, epigenetic, and clinical survival information from the TCGA acute myeloid leukemia cohort.
+
+**Selected reported results:** 151 RNA-seq samples passed initial QC; 405,572 methylation probes retained; 22 of 100 adjusted cross-omics PC-pair associations remained significant. The repository documents exploratory status and cautions against interpreting associations as clinically validated biomarkers.
+
+![Kaplan-Meier overall survival analysis from TCGA-LAML](https://raw.githubusercontent.com/AminMosallanejad339/TCGA_LAML_Multiomics/main/docs/figures/kaplan_meier_overall_survival.png)
+
+#### 3. [Environmental Metagenomics — Industrial vs Municipal Wastewater](https://github.com/AminMosallanejad339/Environmental_Metagenomics_Phase1)
+**Shotgun metagenomics · Kraken2 · Bracken · HUMAnN · KEGG · Galaxy**
+
+Comparative analysis of activated-sludge microbial communities and functional potential in industrial and municipal wastewater treatment systems.
+
+**Project status:** Phase 1 is complete for two pilot BioSamples. The README clearly distinguishes descriptive pilot findings from statistically supported system-wide conclusions; Phase 2 is planned for the remaining samples.
+
+![Genus-level abundance dot plot from the wastewater metagenomics project](https://raw.githubusercontent.com/AminMosallanejad339/Environmental_Metagenomics_Phase1/main/results/figures/Publication_v2_Fig1_Genus_DotPlot.png)
+
+### B. Industrial & Environmental Engineering with Data Science
+
+#### 4. [Boiler Efficiency & Anomaly Detection](https://github.com/AminMosallanejad339/Boiler-Efficiency-Anomaly-Detection)
+**Industrial operations · Python · Machine learning · Model evaluation · SHAP**
+
+An applied analytics project exploring boiler operating patterns and anomaly detection. Its value is not just the modeling workflow: the repository also documents performance limitations, class imbalance, fairness/robustness checks, and data-leakage risks.
+
+![Boiler efficiency and anomaly detection project overview](https://raw.githubusercontent.com/AminMosallanejad339/Boiler-Efficiency-Anomaly-Detection/main/FIGURE_01_overview.png)
+
+#### 5. [Wastewater Cost Assessment Dashboard](https://github.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard)
+**Process engineering · CAPEX/OPEX · Cost modeling · Sensitivity analysis**
+
+An engineering-economic model for wastewater treatment systems, connecting process assumptions, capital and operating costs, energy use, and scenario analysis.
+
+![Wastewater cost assessment project visual](https://raw.githubusercontent.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard/master/1.png)
+
+### C. AI for Life-Science Knowledge Work
+
+#### 6. [LungBioAI — Lung Cancer Biomarker Intelligence](https://github.com/AminMosallanejad339/LungBioAI_Lung_Cancer_Biomarker_Intelligence)
+**Biomedical literature · PubMed · Local LLM · Structured extraction · Dashboard**
+
+A computational research prototype for organizing lung-cancer biomarker information from biomedical literature. It explores how language models and structured data workflows can support evidence discovery. It should be viewed as a research/engineering tool, not a clinically validated diagnostic system.
+
+[Open the LungBioAI repository and project materials](https://github.com/AminMosallanejad339/LungBioAI_Lung_Cancer_Biomarker_Intelligence)
 
 ---
 
-## Project Portfolio
+## Additional Work, Grouped by Domain
 
-The repositories below represent different stages of my professional and research development. They are organized by technical domain rather than by a single chronological path.
+The repositories below extend the featured portfolio. They are intentionally secondary so that the main profile remains easy to scan.
 
-### 1. Bioinformatics & Computational Biology
+<details>
+<summary><strong>Bioinformatics, omics & computational research</strong></summary>
 
-Research-oriented projects involving biological datasets, gene expression, transcriptomics, and computational analysis.
+- [GSE10072 — Lung Adenocarcinoma Differential Expression](https://github.com/AminMosallanejad339/GSE10072-Lung-Adenocarcinoma-DE-Analysis)
+- [Krt8 — ADI Sensitivity Analysis](https://github.com/AminMosallanejad339/Krt8-ADI-Sensitivity-Analysis)
+- [Krt8 ADI Biology](https://github.com/AminMosallanejad339/Krt8_ADI_Biology)
+- [R Bioinformatics — Gene Expression](https://github.com/AminMosallanejad339/R_Bioinformatics_GeneExpression)
+- [Hashimoto Thyroiditis — Panoptosis](https://github.com/AminMosallanejad339/Hashimoto_Thyroiditis_Panoptosis)
+- [Cross-Omics RNA–Protein Concordance](https://github.com/AminMosallanejad339/Cross_Omics_RNA_Protein_Concordance)
+- [Vina Docking Validation](https://github.com/AminMosallanejad339/Vina_Docking_Validation)
 
-| Project | Description |
-|---|---|
-| [Bacillus subtilis — Single-Cell Transcriptomics](https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics) | Single-cell transcriptomic analysis, clustering, marker exploration, and biological interpretation. |
-| [GSE10072 — Lung Adenocarcinoma Differential Expression](https://github.com/AminMosallanejad339/GSE10072-Lung-Adenocarcinoma-DE-Analysis) | Reproducible R/Bioconductor workflow for gene-expression analysis. |
-| [Krt8 — ADI Sensitivity Analysis](https://github.com/AminMosallanejad339/Krt8-ADI-Sensitivity-Analysis) | Investigation of clustering sensitivity and annotation robustness in single-cell analysis. |
-| [Krt8 ADI Biology](https://github.com/AminMosallanejad339/Krt8_ADI_Biology) | Biological investigation related to Krt8 and ADI sensitivity. |
-| [R Bioinformatics — Gene Expression](https://github.com/AminMosallanejad339/R_Bioinformatics_GeneExpression) | R-based gene-expression analysis and bioinformatics workflows. |
-| [Hashimoto Thyroiditis — Panoptosis](https://github.com/AminMosallanejad339/Hashimoto_Thyroiditis_Panoptosis) | Computational investigation of gene-expression patterns and biological pathways. |
-| [Cross-Omics RNA–Protein Concordance](https://github.com/AminMosallanejad339/Cross_Omics_RNA_Protein_Concordance) | Exploration of concordance between transcriptomic and protein-level evidence. |
-| [LungBioAI — Lung Cancer Biomarker Intelligence](https://github.com/AminMosallanejad339/LungBioAI_Lung_Cancer_Biomarker_Intelligence) | Computational research direction focused on lung cancer biomarkers and biological data integration. |
-| [TCGA-LAML — Multi-Omics Analysis](https://github.com/AminMosallanejad339/TCGA_LAML_Multiomics) | Multi-omics data analysis and reproducible research workflows using cancer datasets. |
-| [Environmental Metagenomics — Phase 1](https://github.com/AminMosallanejad339/Environmental_Metagenomics_Phase1) | Initial computational exploration of environmental metagenomic data. |
+</details>
 
-### 2. Chemical, Industrial & Environmental Engineering
+<details>
+<summary><strong>Process, water & environmental engineering</strong></summary>
 
-Engineering-oriented applications connecting process knowledge, quantitative analysis, and computational tools.
+- [WaterTube Boiler Designer](https://github.com/AminMosallanejad339/WaterTube-Boiler-Designer)
+- [Water Chemistry Analyzer](https://github.com/AminMosallanejad339/Water-Chemistry-Analyzer)
+- [Clarifier Settling Model](https://github.com/AminMosallanejad339/Clarifier-Settling-Model)
+- [SludgeDry Designer](https://github.com/AminMosallanejad339/SludgeDry-Designer)
+- [WWTP Design Engine](https://github.com/AminMosallanejad339/WWTP_Design_Engine)
+- [Wastewater Treatment Simulation & Modeling](https://github.com/AminMosallanejad339/WWT_SIM_Modeling)
+- [Encyclopedia of Wastewater Process Modeling](https://github.com/AminMosallanejad339/Encyclopedia_of_Wastewater_Process_Modeling)
+- [Atlas Activated Sludge](https://github.com/AminMosallanejad339/Atlas_Activated_Sludge)
 
-| Project | Description |
-|---|---|
-| [Boiler Efficiency & Anomaly Detection](https://github.com/AminMosallanejad339/Boiler-Efficiency-Anomaly-Detection) | Machine-learning exploration of industrial boiler performance and operational anomalies. |
-| [WaterTube Boiler Designer](https://github.com/AminMosallanejad339/WaterTube-Boiler-Designer) | Engineering calculations and preliminary design tools for water-tube boiler applications. |
-| [Water Chemistry Analyzer](https://github.com/AminMosallanejad339/Water-Chemistry-Analyzer) | Water chemistry calculations and analytical utilities for treatment and operational assessment. |
-| [Wastewater Cost Assessment Dashboard](https://github.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard) | Process economics, CAPEX/OPEX estimation, and sensitivity analysis for wastewater systems. |
-| [Clarifier Settling Model](https://github.com/AminMosallanejad339/Clarifier-Settling-Model) | Settling calculations and decision-support concepts for clarification processes. |
-| [SludgeDry Designer](https://github.com/AminMosallanejad339/SludgeDry-Designer) | Engineering-oriented design calculations for sludge drying beds. |
-| [Weather ML Dashboard](https://github.com/AminMosallanejad339/Weather-ML-Dashboard) | Weather-data analysis and machine-learning dashboard concepts. |
+</details>
 
-### 3. Data Science, Data Engineering & Automation
+<details>
+<summary><strong>Data engineering, automation & infrastructure</strong></summary>
 
-Projects focused on data preparation, pipeline development, automation, and analytical infrastructure.
+- [NiFi–Airflow Pro](https://github.com/AminMosallanejad339/NiFi-Airflow-Pro)
+- [Airflow–Elastic–MariaDB](https://github.com/AminMosallanejad339/Airflow-Elastic-MariaDB-Pro)
+- [Airflow–ELK Integration](https://github.com/AminMosallanejad339/Airflow-Link-ELK-Pro)
+- [Spark Technical Project](https://github.com/AminMosallanejad339/Spark-Theo-Pro)
+- [Kafka Technical Project](https://github.com/AminMosallanejad339/Kafka-Theo)
+- [PostgreSQL Technical Project](https://github.com/AminMosallanejad339/Postgres-Pro)
+- [Data Preparation Curriculum](https://github.com/AminMosallanejad339/Data-Prep-Curriculum)
+- **StockETL Automation:** private repository; not included as a public portfolio item.
 
-| Project | Description |
-|---|---|
-| [Data Preparation Master Curriculum](https://github.com/AminMosallanejad339/Data-Prep-Curriculum) | Structured learning and reference material for data preparation and analytical workflows. |
-| [Docker & Podman — Technical Notes](https://github.com/AminMosallanejad339/Docker-Podman_Theo) | Practical exploration of container technologies and their development workflows. |
-| **StockETL Automation** | Private repository: ETL orchestration and automation using Airflow and containerized infrastructure. |
+</details>
 
-### 4. Computational Methods & Research Methodology
+<details>
+<summary><strong>Learning notes, foundations & other technical work</strong></summary>
 
-Projects exploring research workflows, computational validation, and methodological development.
+- [Machine Learning](https://github.com/AminMosallanejad339/MachineLearning-Theo)
+- [Data Science Concepts](https://github.com/AminMosallanejad339/DataScience-Concept-Theo)
+- [Data Engineering Concepts](https://github.com/AminMosallanejad339/Data-Engineering-Concept-Theo)
+- [Data Engineering Tools](https://github.com/AminMosallanejad339/Data-Engineering-Tools-Theo)
+- [Linear Algebra](https://github.com/AminMosallanejad339/LinearAlgebra-Theo)
+- [Probability & Statistics](https://github.com/AminMosallanejad339/ProbabilityStatistics-Theo)
+- [Calculus](https://github.com/AminMosallanejad339/Calculus-Theo)
+- [Linux & Data Engineering](https://github.com/AminMosallanejad339/Linux_DataEng_Theo)
+- [DevOps](https://github.com/AminMosallanejad339/DevOps-Theo)
+- [Cybersecurity](https://github.com/AminMosallanejad339/CyberSecurity-Theo)
 
-| Project | Description |
-|---|---|
-| [Vina Docking Validation](https://github.com/AminMosallanejad339/Vina_Docking_Validation) | Reproducibility and validation considerations for molecular docking workflows. |
-| **BRQSRF** | Private, proposal-stage work on bioinformatics research quality and reproducibility. |
-| **CANT-HYD / HADEG Concordance** | Private research proposal; benchmark results have not yet been produced. |
+</details>
 
 ---
 
 ## Technical Toolkit
 
-My toolkit reflects both practical engineering experience and computational project work.
-
-| Category | Technologies & Areas |
+| Domain | Tools and methods |
 |---|---|
-| **Programming & Querying** | Python, R, SQL |
-| **Data Science & Machine Learning** | scikit-learn, statistical analysis, exploratory data analysis, anomaly detection |
-| **Bioinformatics** | R/Bioconductor, Scanpy, transcriptomics, single-cell and multi-omics analysis |
-| **Data Engineering** | Apache Airflow, Docker, ETL concepts, data preparation, workflow orchestration |
-| **Analytics & Visualization** | Tableau, SAS Enterprise Miner, analytical dashboards |
-| **Industrial Engineering** | Utility systems, boilers, water and wastewater treatment, process monitoring, operational troubleshooting |
+| Programming & analysis | Python, R, SQL, pandas, NumPy |
+| Machine learning | scikit-learn, statistical modeling, anomaly detection, model evaluation |
+| Bioinformatics | Bioconductor, Scanpy, transcriptomics, single-cell and multi-omics workflows |
+| Metagenomics | Kraken2, Bracken, HUMAnN, KEGG, Galaxy |
+| Data engineering | Apache Airflow, Apache NiFi, Docker, ETL, orchestration |
+| Visualization & apps | Streamlit, Plotly, Matplotlib, analytical dashboards |
+| Industrial engineering | Utility systems, boilers, desalination, water and wastewater treatment, process monitoring |
 
-*The tools listed reflect my project work, academic background, and professional experience; proficiency and practical depth vary by technology.*
-
----
+*The toolkit reflects technologies used across projects and professional work; depth of experience varies by tool.*
 
 ## Education
 
-**MSc — Data Science and Business Analytics (Data Engineering)**  
-Asia Pacific University (APU), Malaysia · 2024–2025  
-GPA: 3.7/4.0
-
-**MSc — Chemical Engineering (Biotechnology)**  
-Islamic Azad University, Quchan Branch · 2013–2016  
-GPA: 18.14/20
-
-**BSc — Chemical Engineering (Petroleum Refining)**  
-Islamic Azad University, Gachsaran Branch · 1998–2003
-
----
+- **MSc — Data Science and Business Analytics (Data Engineering)** · Asia Pacific University (APU), Malaysia · 2024–2025 · GPA: 3.7/4.0
+- **MSc — Chemical Engineering (Biotechnology)** · Islamic Azad University, Quchan Branch · 2013–2016 · GPA: 18.14/20
+- **BSc — Chemical Engineering (Petroleum Refining)** · Islamic Azad University, Gachsaran Branch · 1998–2003
 
 ## Industrial Experience
 
 **South Pars Gas Complex · 2007–2024**
 
-My industrial experience includes utility operations, process engineering, operational monitoring, troubleshooting, and control-room activities in large-scale gas processing facilities.
+Progressive roles in utility operations, process engineering, operational monitoring, troubleshooting, and control-room activities.
 
-**Senior Utility Engineer — Phase 19**  
-2017–2024
+- Senior Utility Engineer — Phase 19 · 2017–2024
+- Utility Supervisor / Senior Control Room Operator / Senior Field Operator — Phases 6, 7 & 8 · 2007–2017
 
-**Utility Supervisor / Senior Control Room Operator / Senior Field Operator — Phases 6, 7 & 8**  
-2007–2017
-
-Selected areas of experience:
-
-- Industrial water-tube boilers, including 185-ton/hour units.
-- Low-NOx burners and boiler feedwater chemical passivation.
-- Cryogenic nitrogen production and utility systems.
-- Seawater intake and MED-TVC desalination.
-- Ion exchange and potable water treatment.
-- Wastewater treatment, oil recovery, aeration, and trickling filters.
-- Yokogawa Distributed Control System (DCS).
-- Process troubleshooting, performance testing, HSE, and Permit to Work activities.
+Selected systems and responsibilities include industrial water-tube boilers (including 185 t/h units), cryogenic nitrogen production, seawater intake and MED-TVC desalination, ion exchange, potable-water and wastewater treatment, Yokogawa DCS, process troubleshooting, performance testing, HSE, and Permit to Work.
 
 ---
 
-## Professional Development
+## Research & Collaboration
 
-- **National Bioinformatics Training Program** — Biocan / IRBIOINF · 2024–present · In progress
-- **Python in Bioinformatics** — University of Tehran · 2023
-- **Advanced Data Engineering** — Sharif University of Technology · 2023
+I welcome conversations about:
 
----
+- Bioinformatics, transcriptomics, single-cell and multi-omics research.
+- Environmental and wastewater metagenomics.
+- Industrial analytics, process performance, and anomaly detection.
+- Data engineering, reproducible workflows, and applied machine learning.
+- Interdisciplinary research collaborations and suitable academic opportunities.
 
-## Research Principles
-
-Across engineering and computational projects, I aim to follow a few consistent principles:
-
-- **Reproducibility:** Documenting workflows, assumptions, and analytical steps.
-- **Transparency:** Distinguishing measured results from assumptions, estimates, and preliminary findings.
-- **Engineering relevance:** Connecting computational outputs to meaningful technical questions.
-- **Methodological care:** Considering data quality, validation, limitations, and uncertainty.
-- **Continuous learning:** Developing capabilities across engineering, data science, and computational biology.
+**Contact:** [LinkedIn](https://www.linkedin.com/in/amin-mosallanejad) · [Email](mailto:mosallanejadamin1400@gmail.com)
 
 ---
 
-## Collaboration & Opportunities
-
-I welcome opportunities to contribute to:
-
-- Interdisciplinary research and computational biology projects.
-- Industrial data science and process analytics.
-- Data engineering and analytical workflow development.
-- Environmental and biotechnology applications.
-- Research collaborations connecting engineering and life sciences.
-
-My long-term direction is to combine **industrial engineering experience, data-driven problem-solving, and computational research** into practical and scientifically responsible work.
-
-<div align="center">
-
-### Let's Connect
-
-[LinkedIn](https://www.linkedin.com/in/amin-mosallanejad) · [Portfolio](https://aminmosallanejad339.github.io) · [Email](mailto:mosallanejadamin1400@gmail.com)
-
-</div>
+<sub>Portfolio note: project results are reported with their scope and limitations in the linked repositories. Research-stage analyses are exploratory unless explicitly stated otherwise.</sub>
