@@ -39,7 +39,7 @@ Analysis of bacterial transcriptional heterogeneity using public single-cell dat
 
 **Selected reported results:** 24,702 cells after quality control; 763 cells in the Iol-high population; minimum pairwise Jaccard similarity of 0.9922.
 
-![UMAP Leiden clusters from the Bacillus subtilis single-cell analysis](https://raw.githubusercontent.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics/main/figures/M14_UMAP_leiden.png)
+<p align="center"><img src="https://raw.githubusercontent.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics/main/figures/M14_UMAP_leiden.png" alt="UMAP Leiden clusters from the Bacillus subtilis single-cell analysis" width="460"></p>
 
 #### 2. [TCGA-LAML — Integrative Multi-Omics Analysis](https://github.com/AminMosallanejad339/TCGA_LAML_Multiomics)
 **RNA-seq · DNA methylation · Survival analysis · Bootstrap · Streamlit**
@@ -48,7 +48,7 @@ A reproducible computational analysis integrating transcriptomic, epigenetic, an
 
 **Selected reported results:** 151 RNA-seq samples passed initial QC; 405,572 methylation probes retained; 22 of 100 adjusted cross-omics PC-pair associations remained significant. The repository documents exploratory status and cautions against interpreting associations as clinically validated biomarkers.
 
-![Kaplan-Meier overall survival analysis from TCGA-LAML](https://raw.githubusercontent.com/AminMosallanejad339/TCGA_LAML_Multiomics/main/docs/figures/kaplan_meier_overall_survival.png)
+<p align="center"><img src="https://raw.githubusercontent.com/AminMosallanejad339/TCGA_LAML_Multiomics/main/docs/figures/kaplan_meier_overall_survival.png" alt="Kaplan-Meier overall survival analysis from TCGA-LAML" width="460"></p>
 
 #### 3. [Environmental Metagenomics — Industrial vs Municipal Wastewater](https://github.com/AminMosallanejad339/Environmental_Metagenomics_Phase1)
 **Shotgun metagenomics · Kraken2 · Bracken · HUMAnN · KEGG · Galaxy**
@@ -57,7 +57,7 @@ Comparative analysis of activated-sludge microbial communities and functional po
 
 **Project status:** Phase 1 is complete for two pilot BioSamples. The README clearly distinguishes descriptive pilot findings from statistically supported system-wide conclusions; Phase 2 is planned for the remaining samples.
 
-![Genus-level abundance dot plot from the wastewater metagenomics project](https://raw.githubusercontent.com/AminMosallanejad339/Environmental_Metagenomics_Phase1/main/results/figures/Publication_v2_Fig1_Genus_DotPlot.png)
+<p align="center"><img src="https://raw.githubusercontent.com/AminMosallanejad339/Environmental_Metagenomics_Phase1/main/results/figures/Publication_v2_Fig1_Genus_DotPlot.png" alt="Genus-level abundance dot plot from the wastewater metagenomics project" width="460"></p>
 
 ### B. Industrial & Environmental Engineering with Data Science
 
@@ -66,14 +66,14 @@ Comparative analysis of activated-sludge microbial communities and functional po
 
 An applied analytics project exploring boiler operating patterns and anomaly detection. Its value is not just the modeling workflow: the repository also documents performance limitations, class imbalance, fairness/robustness checks, and data-leakage risks.
 
-![Boiler efficiency and anomaly detection project overview](https://raw.githubusercontent.com/AminMosallanejad339/Boiler-Efficiency-Anomaly-Detection/main/FIGURE_01_overview.png)
+<p align="center"><img src="https://raw.githubusercontent.com/AminMosallanejad339/Boiler-Efficiency-Anomaly-Detection/main/FIGURE_01_overview.png" alt="Boiler efficiency and anomaly detection project overview" width="460"></p>
 
 #### 5. [Wastewater Cost Assessment Dashboard](https://github.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard)
 **Process engineering · CAPEX/OPEX · Cost modeling · Sensitivity analysis**
 
 An engineering-economic model for wastewater treatment systems, connecting process assumptions, capital and operating costs, energy use, and scenario analysis.
 
-![Wastewater cost assessment project visual](https://raw.githubusercontent.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard/master/1.png)
+<p align="center"><img src="https://raw.githubusercontent.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard/master/1.png" alt="Wastewater cost assessment project visual" width="460"></p>
 
 ### C. AI for Life-Science Knowledge Work
 
