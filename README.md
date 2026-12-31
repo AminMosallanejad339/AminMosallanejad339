@@ -1,6 +1,6 @@
 <div align="center">
 
-![Amin Mosallanejad — professional portfolio banner](banner1.png)
+![Amin Mosallanejad — professional portfolio banner](banner2.png)
 
 ![Amin Mosallanejad — animated introduction](intro.gif)
 
