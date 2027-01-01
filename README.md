@@ -35,7 +35,7 @@ These projects represent my current transition into computational biology alongs
 | [**Environmental wastewater metagenomics**](https://github.com/AminMosallanejad339/Environmental_Metagenomics_Phase1) · [DOI](https://doi.org/10.5281/zenodo.25738770) | How do pilot industrial and municipal activated-sludge samples differ in microbial composition and inferred functional potential? Workflow includes read QC, Kraken2/Bracken, HUMAnN, and functional marker analysis. | Pilot profiles showed contrasting genus-level patterns, including *Thauera* (11.094% vs 2.617%) and *Acidovorax* (0.637% vs 12.683%). | One BioSample per category in Phase 1; descriptive findings only. Phase 2 addresses workflow validation and the remaining 10 BioSamples. |
 | [**TCGA-LAML integrative multi-omics**](https://github.com/AminMosallanejad339/TCGA_LAML_Multiomics) · [DOI](https://doi.org/10.5281/zenodo.25798508) | How are RNA-seq, DNA methylation, and clinical survival patterns related in acute myeloid leukemia? Includes QC, survival analysis, PCA, adjusted cross-omics correlations, and bootstrap assessment. | 151 RNA-seq samples passed initial QC; 405,572 methylation probes retained; 22 of 100 adjusted PC-pair associations were significant. | Exploratory, single-cohort analysis; findings are not clinically validated biomarkers. |
 | [**Bacillus subtilis single-cell transcriptomics**](https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics) | Is an Iol-high transcriptional subpopulation detectable, and is its membership stable across clustering resolutions? | 24,702 cells after QC; 763 cells in the selected Iol-high population; pairwise Jaccard similarities exceeded 0.99. | Computational stability within this dataset does not establish independent biological replication or pathway activity. |
-| [**Boiler anomaly detection**](https://github.com/AminMosallanejad339/Boiler-Efficiency-Anomaly-Detection) | Can operational sensor data support anomaly detection after checking for target leakage? | Isolation Forest achieved ROC-AUC 0.97 and F1 0.44 after leakage-related features were removed. | Low F1 indicates substantial classification limitations; not presented as a deployment-ready monitoring system. |
+| [**Boiler anomaly detection**](https://github.com/AminMosallanejad339/Boiler-Efficiency-Anomaly-Detection) · [DOI](https://doi.org/10.5281/zenodo.25858839) | Can operational sensor data support anomaly detection after checking for target leakage? | Isolation Forest achieved ROC-AUC 0.97 and F1 0.44 after leakage-related features were removed. | Low F1 indicates substantial classification limitations; not presented as a deployment-ready monitoring system. |
 
 ### Selected project figures
 
@@ -92,7 +92,7 @@ These projects represent my current transition into computational biology alongs
 <details>
 <summary><strong>Environmental and process engineering</strong></summary>
 
-- [Wastewater Cost Assessment Dashboard](https://github.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard)
+- [Wastewater Cost Assessment Dashboard](https://github.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard) · [DOI](https://doi.org/10.5281/zenodo.25858899)
 - [Clarifier Settling Model](https://github.com/AminMosallanejad339/Clarifier-Settling-Model)
 - [WaterTube Boiler Designer](https://github.com/AminMosallanejad339/WaterTube-Boiler-Designer)
 - [WWTP Design Engine](https://github.com/AminMosallanejad339/WWTP_Design_Engine)
