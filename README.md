@@ -24,31 +24,7 @@ I am especially interested in research on microbial communities in engineered en
 
 **Current interests:** environmental metagenomics, microbial functional profiling, multi-omics analysis, and reproducible computational research.
 
-**Research direction:** interested in PhD and research-assistant opportunities in environmental metagenomics and microbial ecology, as well as data-focused roles connected to water, energy, and process industries.
-
-## Professional journey
-
-```mermaid
-flowchart LR
-    A["CHEMICAL ENGINEERING<br/> & BIOTECHNOLOGY"]
-    --> B["INDUSTRIAL &<br/>ENVIRONMENTAL SYSTEMS"]
-    --> C["DATA SCIENCE &<br/>DATA ENGINEERING"]
-    --> D["BIOINFORMATICS<br/>Multi-Omics · Metagenomics"]
-
-    style A fill:#eaf2f8,stroke:#6b91b5,color:#243447
-    style B fill:#e8f3ef,stroke:#579b7a,color:#243447
-    style C fill:#fff3df,stroke:#d69a43,color:#243447
-    style D fill:#123b5d,stroke:#38bdf8,color:#ffffff,stroke-width:2px
-```
-
-| Stage | What it contributes |
-|---|---|
-| **Chemical engineering and biotechnology** | Foundations in process behavior, biological systems, and quantitative engineering. |
-| **Industrial and environmental practice** | First-hand understanding of utilities, water and wastewater treatment, desalination, process operations, and complex real-world systems. |
-| **Data science and data engineering** | A computational foundation for organizing, analyzing, evaluating, and communicating complex datasets. |
-| **Bioinformatics — current focus** | Applying these foundations to omics data, microbial communities, and computational biological research. |
-
----
+**Research direction:** interested in PhD and research-assistant opportunities in environmental metagenomics and microbial ecology, as well as data-focused roles connected to water, energy, and process industries. Open to remote research collaboration and suitable international opportunities.
 
 ## Selected research projects
 
@@ -96,7 +72,7 @@ These projects represent my current transition into computational biology alongs
 | **Transcriptomics and single-cell analysis** | Scanpy, Leiden clustering, marker analysis, KEGG enrichment | *B. subtilis* project; related gene-expression analyses |
 | **Multi-omics and survival analysis** | PCA, Cox models, correlation analysis, FDR correction, bootstrap | TCGA-LAML |
 | **Machine learning and model evaluation** | scikit-learn, Isolation Forest, SHAP, leakage assessment | Boiler anomaly detection |
-| **Reproducible research** | Versioned releases, Zenodo DOI, documentation, automated checks | TCGA-LAML and other project repositories |
+| **Reproducible research** | Version-controlled code, documented methods, archived releases, and project-specific validation | TCGA-LAML and other project repositories |
 | **Developing next** | Nextflow/Snakemake, Docker, and HPC workflows | Current learning priorities |
 
 ## Additional projects
