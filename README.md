@@ -2,27 +2,31 @@
 
 ![Amin Mosallanejad — Bioinformatics and Multi-Omics](assets/banner.gif)
 
-# AMIN MOSALLANEJAD
+# Amin Mosallanejad
 
-### Bioinformatics · Multi-Omics · Metagenomics
+### Bioinformatics · Environmental Metagenomics · Multi-Omics
 
-**From industrial and environmental engineering to data-driven biological discovery**
+**Chemical engineering and biotechnology → 17 years in process and environmental systems → MSc Data Science → Bioinformatics**
 
-[LinkedIn](https://www.linkedin.com/in/amin-mosallanejad) · [Portfolio](https://aminmosallanejad339.github.io) · [Email](mailto:mosallanejadamin1400@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/amin-mosallanejad) · [Portfolio](https://aminmosallanejad339.github.io/) · [Email](mailto:mosallanejadamin1400@gmail.com)
 
 </div>
 
 ---
 
-## The direction I am building toward
+## Professional profile
 
-I am moving my professional focus into **bioinformatics**, with a growing emphasis on **multi-omics, metagenomics, transcriptomics, and computational biology**.
+I am transitioning my professional focus into **bioinformatics**, with particular interest in **environmental metagenomics, microbial ecology, transcriptomics, and multi-omics integration**.
 
-My route into this field has been shaped by three connected experiences: a foundation in chemical engineering and biotechnology; more than 17 years working with complex industrial utility and environmental systems; and postgraduate study in data science and data engineering. Together, they have shaped how I approach biological questions: understand the system, work carefully with complex data, test assumptions, and make results reproducible and interpretable.
+My background combines chemical engineering and biotechnology, 17 years of experience in industrial utility and environmental systems, and postgraduate study in data science and data engineering. This combination shapes the questions I bring to computational biology: how do complex biological systems behave, what can the data reliably tell us, and how can computational findings be connected to real-world processes?
 
-I am especially interested in research at the intersection of **microbial communities, environmental systems, and multi-omics data**.
+I am especially interested in research on microbial communities in engineered environments, including wastewater treatment systems.
 
-## Professional Journey
+**Current interests:** environmental metagenomics, microbial functional profiling, multi-omics analysis, and reproducible computational research.
+
+**Research direction:** interested in PhD and research-assistant opportunities in environmental metagenomics and microbial ecology, as well as data-focused roles connected to water, energy, and process industries.
+
+## Professional journey
 
 ```mermaid
 flowchart LR
@@ -37,189 +41,86 @@ flowchart LR
     style D fill:#123b5d,stroke:#38bdf8,color:#ffffff,stroke-width:2px
 ```
 
-### 1 · Engineering foundations
-
-My academic background in **Chemical Engineering** and **Biotechnology** gave me a foundation in process behavior, biological systems, mass and energy balances, and the relationship between operating conditions and system performance.
-
-### 2 · Industrial and environmental practice
-
-From 2007 to 2024, I worked at **South Pars Gas Complex**, progressing through field, control-room, supervisory, and senior utility engineering responsibilities. My work involved the operation and troubleshooting of interconnected utility and environmental systems, including water production and treatment, desalination, wastewater treatment, boilers, and related process infrastructure.
-
-This experience developed capabilities that remain central to my work: systems thinking, interpreting operational data, diagnosing complex behavior, understanding process constraints, and connecting analytical conclusions to real-world conditions.
-
-### 3 · Data-driven problem solving
-
-My postgraduate education in **Data Science and Business Analytics (Data Engineering)** extended that engineering perspective into computational analysis. I developed a stronger foundation for structuring, processing, analyzing, and interpreting data — capabilities I am now directing toward biological datasets and research workflows.
-
-### 4 · Bioinformatics — the focus now
-
-I am currently studying and building projects in **Bioinformatics**, particularly multi-omics and metagenomics. My aim is to develop rigorous computational research skills and contribute to projects where biological interpretation, statistical reasoning, and reliable data workflows meet.
+| Stage | What it contributes |
+|---|---|
+| **Chemical engineering and biotechnology** | Foundations in process behavior, biological systems, and quantitative engineering. |
+| **Industrial and environmental practice** | First-hand understanding of utilities, water and wastewater treatment, desalination, process operations, and complex real-world systems. |
+| **Data science and data engineering** | A computational foundation for organizing, analyzing, evaluating, and communicating complex datasets. |
+| **Bioinformatics — current focus** | Applying these foundations to omics data, microbial communities, and computational biological research. |
 
 ---
 
-## Research portfolio
+## Selected research projects
 
-The projects below are selected to show how I investigate biological systems, work with different forms of omics data, and translate complex datasets into structured analyses. They are research and engineering projects at different stages of development; the scope and limitations of each are documented in its repository.
+These projects represent my current transition into computational biology alongside applied industrial analytics. Each repository documents its methods, results, and limitations.
 
-### 01 · Integrative multi-omics — TCGA-LAML
+| Project | Research question and approach | Selected result | Interpretation boundary |
+|---|---|---|---|
+| [**Environmental wastewater metagenomics**](https://github.com/AminMosallanejad339/Environmental_Metagenomics_Phase1) · [DOI](https://doi.org/10.5281/zenodo.25738770) | How do pilot industrial and municipal activated-sludge samples differ in microbial composition and inferred functional potential? Workflow includes read QC, Kraken2/Bracken, HUMAnN, and functional marker analysis. | Pilot profiles showed contrasting genus-level patterns, including *Thauera* (11.094% vs 2.617%) and *Acidovorax* (0.637% vs 12.683%). | One BioSample per category in Phase 1; descriptive findings only. Phase 2 addresses workflow validation and the remaining 10 BioSamples. |
+| [**TCGA-LAML integrative multi-omics**](https://github.com/AminMosallanejad339/TCGA_LAML_Multiomics) · [DOI](https://doi.org/10.5281/zenodo.25798508) | How are RNA-seq, DNA methylation, and clinical survival patterns related in acute myeloid leukemia? Includes QC, survival analysis, PCA, adjusted cross-omics correlations, and bootstrap assessment. | 151 RNA-seq samples passed initial QC; 405,572 methylation probes retained; 22 of 100 adjusted PC-pair associations were significant. | Exploratory, single-cohort analysis; findings are not clinically validated biomarkers. |
+| [**Bacillus subtilis single-cell transcriptomics**](https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics) | Is an Iol-high transcriptional subpopulation detectable, and is its membership stable across clustering resolutions? | 24,702 cells after QC; 763 cells in the selected Iol-high population; pairwise Jaccard similarities exceeded 0.99. | Computational stability within this dataset does not establish independent biological replication or pathway activity. |
+| [**Boiler anomaly detection**](https://github.com/AminMosallanejad339/Boiler-Efficiency-Anomaly-Detection) | Can operational sensor data support anomaly detection after checking for target leakage? | Isolation Forest achieved ROC-AUC 0.97 and F1 0.44 after leakage-related features were removed. | Low F1 indicates substantial classification limitations; not presented as a deployment-ready monitoring system. |
 
-[**Explore the project →**](https://github.com/AminMosallanejad339/TCGA_LAML_Multiomics)
-
-An exploratory study connecting RNA-seq, DNA methylation, and clinical survival information in acute myeloid leukemia. The work focuses on data quality, cross-omics relationships, and the challenge of interpreting signals across different molecular layers.
-
-**What this work demonstrates:** handling heterogeneous biological datasets; quality control at scale; cross-omics statistical analysis; and communicating findings with appropriate caution.
-
-- 151 RNA-seq samples passed initial quality control.
-- 405,572 methylation probes retained.
-- 22 of 100 adjusted cross-omics PC-pair associations were reported as significant.
-- These findings are exploratory, not clinically validated biomarkers.
+### Selected project figures
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/AminMosallanejad339/TCGA_LAML_Multiomics/main/docs/figures/kaplan_meier_overall_survival.png" width="100%" alt="TCGA-LAML survival analysis"/>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/AminMosallanejad339/Environmental_Metagenomics_Phase1">
+        <img src="https://raw.githubusercontent.com/AminMosallanejad339/Environmental_Metagenomics_Phase1/main/results/figures/Publication_v2_Fig1_Genus_DotPlot.png" width="100%" alt="Environmental metagenomics genus-level dot plot"/>
+      </a>
+      <sub><strong>Environmental metagenomics</strong><br/>Genus-level pilot comparison</sub>
     </td>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/AminMosallanejad339/Environmental_Metagenomics_Phase1/main/results/figures/Publication_v2_Fig1_Genus_DotPlot.png" width="100%" alt="Genus-level metagenomics analysis"/>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/AminMosallanejad339/TCGA_LAML_Multiomics">
+        <img src="https://raw.githubusercontent.com/AminMosallanejad339/TCGA_LAML_Multiomics/main/docs/figures/kaplan_meier_overall_survival.png" width="100%" alt="TCGA-LAML overall survival analysis"/>
+      </a>
+      <sub><strong>TCGA-LAML multi-omics</strong><br/>Overall survival analysis</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center"><sub>TCGA-LAML · Overall survival</sub></td>
-    <td align="center"><sub>Environmental metagenomics · Genus-level profile</sub></td>
   </tr>
 </table>
 
-### 02 · Environmental metagenomics — wastewater microbial communities
-
-[**Explore the project →**](https://github.com/AminMosallanejad339/Environmental_Metagenomics_Phase1)
-
-A pilot investigation of microbial community composition and functional potential in industrial and municipal wastewater contexts. This project connects my previous environmental engineering experience with a new computational perspective on microbial ecosystems.
-
-**What this work demonstrates:** framing environmental questions as biological data questions; organizing a metagenomic analysis workflow; and interpreting taxonomic and functional profiles within the limits of pilot data.
-
-- Phase 1 covers two pilot BioSamples.
-- The workflow includes taxonomic profiling and functional analysis.
-- The current sample scope does not support broad system-wide conclusions.
-
-
-
-### 03 · Single-cell transcriptomics — Bacillus subtilis
-
-[**Explore the project →**](https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics)
-
-A computational study of bacterial transcriptional heterogeneity, including the identification and examination of an Iol-high cell population and the stability of clustering results.
-
-**What this work demonstrates:** working with single-cell expression data; evaluating cellular subpopulations; and assessing the robustness of computational structure rather than relying on visual patterns alone.
-
-- 24,702 cells remained after quality control.
-- 763 cells were identified in the Iol-high population.
-- Minimum pairwise Jaccard similarity reported: 0.9922.
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics/main/figures/M14_UMAP_leiden.png" width="68%" alt="Bacillus subtilis single-cell UMAP"/>
+  <a href="https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics">
+    <img src="https://raw.githubusercontent.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics/main/figures/M14_UMAP_leiden.png" width="62%" alt="Bacillus subtilis single-cell UMAP"/>
+  </a>
   <br/>
-  <sub>Bacillus subtilis · Single-cell UMAP</sub>
+  <sub><strong>Bacillus subtilis single-cell transcriptomics</strong> · UMAP and Leiden clusters</sub>
 </p>
 
-### 04 · Biomedical evidence organization — LungBioAI
+## Capabilities demonstrated in projects
 
-[**Explore the project →**](https://github.com/AminMosallanejad339/LungBioAI_Lung_Cancer_Biomarker_Intelligence)
+| Area | Methods and tools | Evidence |
+|---|---|---|
+| **Metagenomics** | fastp, Kraken2, Bracken, HUMAnN, Galaxy | Wastewater metagenomics |
+| **Transcriptomics and single-cell analysis** | Scanpy, Leiden clustering, marker analysis, KEGG enrichment | *B. subtilis* project; related gene-expression analyses |
+| **Multi-omics and survival analysis** | PCA, Cox models, correlation analysis, FDR correction, bootstrap | TCGA-LAML |
+| **Machine learning and model evaluation** | scikit-learn, Isolation Forest, SHAP, leakage assessment | Boiler anomaly detection |
+| **Reproducible research** | Versioned releases, Zenodo DOI, documentation, automated checks | TCGA-LAML and other project repositories |
+| **Developing next** | Nextflow/Snakemake, Docker, and HPC workflows | Current learning priorities |
 
-A research and engineering prototype for extracting and organizing biomarker-related evidence from biomedical literature. It explores how language models and structured data workflows can support literature analysis while keeping evidence traceable.
-
-**What this work demonstrates:** structuring unstructured biomedical information, separating extracted claims from validated evidence, and designing research-support workflows. This is not a clinical diagnostic tool.
-
-### 05 · Industrial analytics — boiler efficiency and anomaly detection
-
-[**Explore the project →**](https://github.com/AminMosallanejad339/Boiler-Efficiency-Anomaly-Detection)
-
-An applied machine-learning project grounded in industrial process understanding. It examines how operational data can support anomaly detection and equipment-performance analysis.
-
-**What this work demonstrates:** translating process knowledge into analytical questions, evaluating model performance beyond headline accuracy, and recognizing false-positive and class-imbalance limitations.
-
-### 06 · Environmental engineering economics — wastewater cost assessment
-
-[**Explore the project →**](https://github.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard)
-
-An engineering-economic analysis connecting wastewater treatment assumptions with capital cost, operating cost, energy demand, and scenario comparisons.
-
-**What this work demonstrates:** combining process understanding, quantitative modeling, and decision-oriented communication for environmental infrastructure.
-
----
-
-## How I approach a research problem
-
-Across engineering and computational research, my approach is consistent: define the question before choosing a method; understand the origin and limitations of the data; make each analytical step traceable; and distinguish observed patterns from interpretations or claims.
-
-```mermaid
-flowchart LR
-    A["Research question"] --> B["Data context<br/>Source · Metadata · Quality"]
-    B --> C["Analysis<br/>Appropriate computational methods"]
-    C --> D["Evaluation<br/>Robustness · Uncertainty · Validation"]
-    D --> E["Interpretation<br/>Biological or engineering meaning"]
-    E --> F["Reproducible outputs<br/>Figures · Documentation · Code"]
-```
-
-## Capabilities I bring to research
-
-Rather than treating skills as a list of software names, I see my capabilities as a connected set:
-
-| Capability | How it contributes |
-|---|---|
-| **Systems thinking** | Understanding how components, constraints, and operating conditions interact in complex biological or engineered systems. |
-| **Quantitative reasoning** | Using statistical thinking and data analysis to investigate patterns, compare conditions, and evaluate evidence. |
-| **Biological data analysis** | Working with transcriptomic, single-cell, multi-omics, and metagenomic datasets as I develop deeper bioinformatics expertise. |
-| **Data workflow design** | Organizing data processing into traceable, repeatable stages with attention to quality and consistency. |
-| **Model evaluation** | Assessing assumptions, uncertainty, robustness, and error — not just reporting a model score. |
-| **Engineering interpretation** | Connecting computational results to process context and practical environmental or biological questions. |
-| **Research communication** | Presenting methods, results, limitations, and visual evidence clearly and responsibly. |
-
-## Academic background
-
-- **MSc — Data Science and Business Analytics (Data Engineering)** · Asia Pacific University (APU), Malaysia · 2024–2025 · GPA: 3.7/4.0
-- **MSc — Chemical Engineering (Biotechnology)** · Islamic Azad University, Quchan Branch · 2013–2016 · GPA: 18.14/20
-- **BSc — Chemical Engineering (Petroleum Refining)** · Islamic Azad University, Gachsaran Branch · 1998–2003
-- **Current study direction:** Bioinformatics, with emphasis on Multi-Omics and Metagenomics.
-
-## Industrial experience
-
-**South Pars Gas Complex · 2007–2024**
-
-- **Senior Utility Engineer — Phase 19 · 2017–2024**
-- **Utility Supervisor / Senior Control Room Operator / Senior Field Operator — Phases 6, 7 & 8 · 2007–2017**
-
-My responsibilities and operating environment covered industrial utility systems, boilers, cryogenic nitrogen production, seawater intake, MED-TVC desalination, ion exchange, potable-water and wastewater treatment, process monitoring, troubleshooting, Yokogawa DCS, HSE, and Permit to Work.
-
-This is the practical engineering foundation behind my interest in environmental microbiology and data-driven analysis of complex systems.
-
----
-
-## Beyond the featured projects
+## Additional projects
 
 <details>
 <summary><strong>Bioinformatics and computational biology</strong></summary>
 
+- [LungBioAI — biomedical literature and biomarker evidence extraction](https://github.com/AminMosallanejad339/LungBioAI_Lung_Cancer_Biomarker_Intelligence)
 - [GSE10072 — Lung Adenocarcinoma Differential Expression](https://github.com/AminMosallanejad339/GSE10072-Lung-Adenocarcinoma-DE-Analysis)
 - [Krt8 — ADI Sensitivity Analysis](https://github.com/AminMosallanejad339/Krt8-ADI-Sensitivity-Analysis)
 - [Krt8 ADI Biology](https://github.com/AminMosallanejad339/Krt8_ADI_Biology)
-- [R Bioinformatics — Gene Expression](https://github.com/AminMosallanejad339/R_Bioinformatics_GeneExpression)
-- [Hashimoto Thyroiditis — Panoptosis](https://github.com/AminMosallanejad339/Hashimoto_Thyroiditis_Panoptosis)
-- [Cross-Omics RNA–Protein Concordance](https://github.com/AminMosallanejad339/Cross_Omics_RNA_Protein_Concordance)
 - [Vina Docking Validation](https://github.com/AminMosallanejad339/Vina_Docking_Validation)
+- [Cross-Omics RNA–Protein Concordance](https://github.com/AminMosallanejad339/Cross_Omics_RNA_Protein_Concordance)
 
 </details>
 
 <details>
 <summary><strong>Environmental and process engineering</strong></summary>
 
-- [WaterTube Boiler Designer](https://github.com/AminMosallanejad339/WaterTube-Boiler-Designer)
-- [Water Chemistry Analyzer](https://github.com/AminMosallanejad339/Water-Chemistry-Analyzer)
+- [Wastewater Cost Assessment Dashboard](https://github.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard)
 - [Clarifier Settling Model](https://github.com/AminMosallanejad339/Clarifier-Settling-Model)
-- [SludgeDry Designer](https://github.com/AminMosallanejad339/SludgeDry-Designer)
+- [WaterTube Boiler Designer](https://github.com/AminMosallanejad339/WaterTube-Boiler-Designer)
 - [WWTP Design Engine](https://github.com/AminMosallanejad339/WWTP_Design_Engine)
-- [Wastewater Treatment Simulation & Modeling](https://github.com/AminMosallanejad339/WWT_SIM_Modeling)
-- [Encyclopedia of Wastewater Process Modeling](https://github.com/AminMosallanejad339/Encyclopedia_of_Wastewater_Process_Modeling)
-- [Atlas Activated Sludge](https://github.com/AminMosallanejad339/Atlas_Activated_Sludge)
+- [Water Chemistry Analyzer](https://github.com/AminMosallanejad339/Water-Chemistry-Analyzer)
 
 </details>
 
@@ -231,25 +132,40 @@ This is the practical engineering foundation behind my interest in environmental
 - [Airflow–ELK Integration](https://github.com/AminMosallanejad339/Airflow-Link-ELK-Pro)
 - [Spark Technical Project](https://github.com/AminMosallanejad339/Spark-Theo-Pro)
 - [Kafka Technical Project](https://github.com/AminMosallanejad339/Kafka-Theo)
-- [PostgreSQL Technical Project](https://github.com/AminMosallanejad339/Postgres-Pro)
-- [Data Preparation Curriculum](https://github.com/AminMosallanejad339/Data-Prep-Curriculum)
 
 </details>
 
-## Research interests & collaboration
+## Education
 
-I welcome conversations with research groups, academic supervisors, and interdisciplinary teams working in:
+| Period | Qualification |
+|---|---|
+| **2024–2025** | MSc Data Science and Business Analytics (Data Engineering) · Asia Pacific University, Malaysia · GPA 3.7/4.0 |
+| **2013–2016** | MSc Chemical Engineering (Biotechnology) · Islamic Azad University, Quchan Branch · GPA 18.14/20 |
+| **1998–2003** | BSc Chemical Engineering (Petroleum Refining) · Islamic Azad University, Gachsaran Branch |
 
+## Industrial experience
+
+**South Pars Gas Complex · 2007–2024**
+
+- **Senior Utility Engineer — Phase 19 · 2017–2024**
+- **Utility Supervisor / Senior Control Room Operator / Senior Field Operator — Phases 6, 7, and 8 · 2007–2017**
+
+Experience included utility operations and troubleshooting across boilers, cryogenic nitrogen production, seawater intake, MED-TVC desalination, ion exchange, potable-water and wastewater treatment, process monitoring, Yokogawa DCS, HSE, and Permit to Work.
+
+This experience provides practical context for my research interest in microbial communities and data-driven analysis of engineered environmental systems.
+
+## Research interests and collaboration
+
+I welcome conversations with academic supervisors, research groups, and interdisciplinary teams working on:
+
+- Environmental metagenomics and microbial ecology.
+- Microbial communities in engineered and wastewater treatment systems.
 - Multi-omics integration and computational biology.
-- Metagenomics, microbial ecology, and environmental microbiology.
 - Transcriptomics and single-cell analysis.
-- Biological data workflows and reproducible research.
-- Data-driven approaches to environmental and engineered systems.
+- Reproducible biological data workflows.
 
-**I am particularly interested in research opportunities that help me deepen my bioinformatics expertise while bringing a systems-engineering and data-focused perspective to biological questions.**
-
-[Connect on LinkedIn](https://www.linkedin.com/in/amin-mosallanejad) · [Contact by email](mailto:mosallanejadamin1400@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/amin-mosallanejad) · [Email](mailto:mosallanejadamin1400@gmail.com) · [Portfolio](https://aminmosallanejad339.github.io/)
 
 ---
 
-<sub>Research integrity: project findings are presented within the scope of their datasets and methods. Exploratory analyses are not equivalent to independent validation, clinical evidence, or broad biological conclusions.</sub>
+<sub>Research integrity: results are reported within the scope of their datasets and methods. Pilot comparisons are descriptive; exploratory computational findings are not equivalent to independent validation, clinical evidence, or demonstrated biological activity.</sub>
