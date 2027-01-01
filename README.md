@@ -1,188 +1,190 @@
 <div align="center">
 
-![Amin Mosallanejad — Bioinformatics, Multi-Omics & Data Engineering](assets/banner.gif)
+![Amin Mosallanejad — Bioinformatics and Multi-Omics](assets/banner.gif)
 
 # AMIN MOSALLANEJAD
 
-### Bioinformatics | Multi-Omics | Metagenomics
+### Bioinformatics · Multi-Omics · Metagenomics
 
-**Transitioning from Chemical Engineering, Biotechnology & Data Science into Bioinformatics.**
+**From industrial and environmental engineering to data-driven biological discovery**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-mosallanejad)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-1f6feb?style=flat-square&logo=githubpages&logoColor=white)](https://aminmosallanejad339.github.io)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mosallanejadamin1400@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/amin-mosallanejad) · [Portfolio](https://aminmosallanejad339.github.io) · [Email](mailto:mosallanejadamin1400@gmail.com)
 
 </div>
 
 ---
 
-## Research Direction
+## The direction I am building toward
 
-My current focus is **Bioinformatics**, with particular interest in **Multi-Omics, Metagenomics, Transcriptomics, and computational analysis of biological systems**.
+I am moving my professional focus into **bioinformatics**, with a growing emphasis on **multi-omics, metagenomics, transcriptomics, and computational biology**.
 
-I am building on an interdisciplinary background: Chemical Engineering and Biotechnology, postgraduate training in Data Science and Data Engineering, and 17+ years of industrial experience in utility systems and environmental operations. I now apply this engineering and data foundation to biological datasets, reproducible computational workflows, and research questions.
+My route into this field has been shaped by three connected experiences: a foundation in chemical engineering and biotechnology; more than 17 years working with complex industrial utility and environmental systems; and postgraduate study in data science and data engineering. Together, they have shaped how I approach biological questions: understand the system, work carefully with complex data, test assumptions, and make results reproducible and interpretable.
 
-**Research interests:** Multi-Omics Integration · Shotgun Metagenomics · Transcriptomics · Single-Cell Analysis · Microbial Communities · Biological Data Pipelines · Reproducible Research
+I am especially interested in research at the intersection of **microbial communities, environmental systems, and multi-omics data**.
 
-## My Transition — From Industrial Systems to Biological Data
+## A professional journey — and how each stage contributes
 
 ```mermaid
 flowchart TD
-    A["Chemical Engineering<br/>Biotechnology"] --> B["Industrial & Environmental Engineering<br/>Utilities · Water · Wastewater"]
-    B --> C["Data Science & Data Engineering<br/>Python · R · SQL · ETL · ML"]
-    C --> D["BIOINFORMATICS<br/>Multi-Omics · Metagenomics · Transcriptomics"]
-    D --> E["Research Goal<br/>Reproducible computational biology"]
-    style D fill:#14532d,color:#ffffff,stroke:#22c55e
-    style E fill:#172554,color:#ffffff,stroke:#60a5fa
+    A["CHEMICAL ENGINEERING & BIOTECHNOLOGY<br/>Process thinking · Biological foundations"] 
+    --> B["INDUSTRIAL & ENVIRONMENTAL SYSTEMS<br/>17+ years · Utilities · Water & wastewater"]
+    B --> C["DATA SCIENCE & DATA ENGINEERING<br/>Quantitative analysis · Data workflows · Modeling"]
+    C --> D["BIOINFORMATICS — CURRENT DIRECTION<br/>Multi-Omics · Metagenomics · Transcriptomics"]
+    D --> E["LONG-TERM CONTRIBUTION<br/>Reproducible computational biology<br/>Environmental and biomedical research"]
+    style D fill:#123b5d,color:#ffffff,stroke:#38bdf8,stroke-width:2px
+    style E fill:#164e3b,color:#ffffff,stroke:#34d399
 ```
 
-## Selected Research & Technical Projects
+### 1 · Engineering foundations
 
-These projects represent my current transition toward computational biology. Results below are project-reported and should be interpreted within each repository's documented scope.
+My academic background in **Chemical Engineering** and **Biotechnology** gave me a foundation in process behavior, biological systems, mass and energy balances, and the relationship between operating conditions and system performance.
 
-### 1. [TCGA-LAML — Integrative Multi-Omics Analysis](https://github.com/AminMosallanejad339/TCGA_LAML_Multiomics)
-**RNA-seq · DNA Methylation · Cross-Omics Analysis · Survival Analysis · Streamlit**
+### 2 · Industrial and environmental practice
 
-An exploratory analysis integrating transcriptomic, epigenetic, and clinical survival information from the TCGA acute myeloid leukemia cohort.
+From 2007 to 2024, I worked at **South Pars Gas Complex**, progressing through field, control-room, supervisory, and senior utility engineering responsibilities. My work involved the operation and troubleshooting of interconnected utility and environmental systems, including water production and treatment, desalination, wastewater treatment, boilers, and related process infrastructure.
+
+This experience developed capabilities that remain central to my work: systems thinking, interpreting operational data, diagnosing complex behavior, understanding process constraints, and connecting analytical conclusions to real-world conditions.
+
+### 3 · Data-driven problem solving
+
+My postgraduate education in **Data Science and Business Analytics (Data Engineering)** extended that engineering perspective into computational analysis. I developed a stronger foundation for structuring, processing, analyzing, and interpreting data — capabilities I am now directing toward biological datasets and research workflows.
+
+### 4 · Bioinformatics — the focus now
+
+I am currently studying and building projects in **Bioinformatics**, particularly multi-omics and metagenomics. My aim is to develop rigorous computational research skills and contribute to projects where biological interpretation, statistical reasoning, and reliable data workflows meet.
+
+---
+
+## Research portfolio
+
+The projects below are selected to show how I investigate biological systems, work with different forms of omics data, and translate complex datasets into structured analyses. They are research and engineering projects at different stages of development; the scope and limitations of each are documented in its repository.
+
+### 01 · Integrative multi-omics — TCGA-LAML
+
+[**Explore the project →**](https://github.com/AminMosallanejad339/TCGA_LAML_Multiomics)
+
+An exploratory study connecting RNA-seq, DNA methylation, and clinical survival information in acute myeloid leukemia. The work focuses on data quality, cross-omics relationships, and the challenge of interpreting signals across different molecular layers.
+
+**What this work demonstrates:** handling heterogeneous biological datasets; quality control at scale; cross-omics statistical analysis; and communicating findings with appropriate caution.
 
 - 151 RNA-seq samples passed initial quality control.
 - 405,572 methylation probes retained.
 - 22 of 100 adjusted cross-omics PC-pair associations were reported as significant.
-- Findings are exploratory and are not clinically validated biomarkers.
+- These findings are exploratory, not clinically validated biomarkers.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AminMosallanejad339/TCGA_LAML_Multiomics/main/docs/figures/kaplan_meier_overall_survival.png" width="72%" alt="TCGA-LAML Kaplan-Meier survival analysis"/>
+  <img src="https://raw.githubusercontent.com/AminMosallanejad339/TCGA_LAML_Multiomics/main/docs/figures/kaplan_meier_overall_survival.png" width="82%" alt="TCGA-LAML survival analysis"/>
 </p>
 
-### 2. [Environmental Metagenomics — Industrial vs Municipal Wastewater](https://github.com/AminMosallanejad339/Environmental_Metagenomics_Phase1)
-**Shotgun Metagenomics · Kraken2 · Bracken · HUMAnN · KEGG · Galaxy**
+### 02 · Environmental metagenomics — wastewater microbial communities
 
-A pilot comparative study of microbial community composition and functional potential in industrial and municipal wastewater treatment systems.
+[**Explore the project →**](https://github.com/AminMosallanejad339/Environmental_Metagenomics_Phase1)
 
-- Phase 1 completed for two pilot BioSamples.
-- Workflow covers taxonomic profiling and functional analysis.
-- Pilot-scale observations are not presented as statistically supported system-wide conclusions.
-- Phase 2 is planned for additional samples.
+A pilot investigation of microbial community composition and functional potential in industrial and municipal wastewater contexts. This project connects my previous environmental engineering experience with a new computational perspective on microbial ecosystems.
+
+**What this work demonstrates:** framing environmental questions as biological data questions; organizing a metagenomic analysis workflow; and interpreting taxonomic and functional profiles within the limits of pilot data.
+
+- Phase 1 covers two pilot BioSamples.
+- The workflow includes taxonomic profiling and functional analysis.
+- The current sample scope does not support broad system-wide conclusions.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AminMosallanejad339/Environmental_Metagenomics_Phase1/main/results/figures/Publication_v2_Fig1_Genus_DotPlot.png" width="72%" alt="Genus-level metagenomics dot plot"/>
+  <img src="https://raw.githubusercontent.com/AminMosallanejad339/Environmental_Metagenomics_Phase1/main/results/figures/Publication_v2_Fig1_Genus_DotPlot.png" width="82%" alt="Genus-level metagenomics analysis"/>
 </p>
 
-### 3. [Bacillus subtilis — Single-Cell Transcriptomics](https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics)
-**Single-Cell RNA-seq · Scanpy · Leiden Clustering · Pathway Analysis**
+### 03 · Single-cell transcriptomics — Bacillus subtilis
 
-A computational study of bacterial transcriptional heterogeneity, including an Iol-high subpopulation and clustering stability analysis.
+[**Explore the project →**](https://github.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics)
 
-- 24,702 cells after quality control.
-- 763 cells in the Iol-high population.
+A computational study of bacterial transcriptional heterogeneity, including the identification and examination of an Iol-high cell population and the stability of clustering results.
+
+**What this work demonstrates:** working with single-cell expression data; evaluating cellular subpopulations; and assessing the robustness of computational structure rather than relying on visual patterns alone.
+
+- 24,702 cells remained after quality control.
+- 763 cells were identified in the Iol-high population.
 - Minimum pairwise Jaccard similarity reported: 0.9922.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics/main/figures/M14_UMAP_leiden.png" width="72%" alt="Bacillus subtilis single-cell UMAP"/>
+  <img src="https://raw.githubusercontent.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics/main/figures/M14_UMAP_leiden.png" width="82%" alt="Bacillus subtilis single-cell UMAP"/>
 </p>
 
-### 4. [LungBioAI — Biomedical Literature & Biomarker Intelligence](https://github.com/AminMosallanejad339/LungBioAI_Lung_Cancer_Biomarker_Intelligence)
-**Biomedical Literature · PubMed · LLM-assisted Extraction · Structured Evidence**
+### 04 · Biomedical evidence organization — LungBioAI
 
-A research/engineering prototype for extracting and organizing biomarker information from biomedical literature. It is not a clinical diagnostic system.
+[**Explore the project →**](https://github.com/AminMosallanejad339/LungBioAI_Lung_Cancer_Biomarker_Intelligence)
 
-### 5. [Boiler Efficiency & Anomaly Detection](https://github.com/AminMosallanejad339/Boiler-Efficiency-Anomaly-Detection)
-**Industrial Analytics · Machine Learning · Model Evaluation · SHAP**
+A research and engineering prototype for extracting and organizing biomarker-related evidence from biomedical literature. It explores how language models and structured data workflows can support literature analysis while keeping evidence traceable.
 
-An applied industrial analytics project. The repository documents model limitations and evaluation concerns, including class imbalance and false-positive risk.
+**What this work demonstrates:** structuring unstructured biomedical information, separating extracted claims from validated evidence, and designing research-support workflows. This is not a clinical diagnostic tool.
 
-### 6. [Wastewater Cost Assessment Dashboard](https://github.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard)
-**Environmental Engineering · CAPEX/OPEX · Energy · Scenario Analysis**
+### 05 · Industrial analytics — boiler efficiency and anomaly detection
 
-An engineering-economic model connecting wastewater process assumptions, capital and operating costs, energy use, and scenario analysis.
+[**Explore the project →**](https://github.com/AminMosallanejad339/Boiler-Efficiency-Anomaly-Detection)
+
+An applied machine-learning project grounded in industrial process understanding. It examines how operational data can support anomaly detection and equipment-performance analysis.
+
+**What this work demonstrates:** translating process knowledge into analytical questions, evaluating model performance beyond headline accuracy, and recognizing false-positive and class-imbalance limitations.
+
+### 06 · Environmental engineering economics — wastewater cost assessment
+
+[**Explore the project →**](https://github.com/AminMosallanejad339/Wastewater-Cost-Assessment-Dashboard)
+
+An engineering-economic analysis connecting wastewater treatment assumptions with capital cost, operating cost, energy demand, and scenario comparisons.
+
+**What this work demonstrates:** combining process understanding, quantitative modeling, and decision-oriented communication for environmental infrastructure.
 
 ---
 
-## Computational Research Workflow
+## How I approach a research problem
 
-A reproducible workflow is central to my approach: from raw biological data to interpretable outputs, with quality checks and documented assumptions at each stage.
+Across engineering and computational research, my approach is consistent: define the question before choosing a method; understand the origin and limitations of the data; make each analytical step traceable; and distinguish observed patterns from interpretations or claims.
 
 ```mermaid
 flowchart LR
-    A["Public datasets<br/>SRA · GEO · TCGA"] --> B["Data ingestion<br/>Metadata & QC"]
-    B --> C["Preprocessing<br/>Filtering & normalization"]
-    C --> D["Computational analysis<br/>Omics · Taxonomy · Statistics"]
-    D --> E["Integration & interpretation"]
-    E --> F["Figures · Reports<br/>Reproducible outputs"]
+    A["Research question"] --> B["Data context<br/>Source · Metadata · Quality"]
+    B --> C["Analysis<br/>Appropriate computational methods"]
+    C --> D["Evaluation<br/>Robustness · Uncertainty · Validation"]
+    D --> E["Interpretation<br/>Biological or engineering meaning"]
+    E --> F["Reproducible outputs<br/>Figures · Documentation · Code"]
 ```
 
-## Skills Landscape
+## Capabilities I bring to research
 
-<div align="center">
+Rather than treating skills as a list of software names, I see my capabilities as a connected set:
 
-**BIOINFORMATICS & OMICS**
-
-![Bioinformatics](https://img.shields.io/badge/Bioinformatics-Research-2563EB?style=for-the-badge)
-![Multiomics](https://img.shields.io/badge/Multi--Omics-Integration-7C3AED?style=for-the-badge)
-![Metagenomics](https://img.shields.io/badge/Metagenomics-Shotgun%20Analysis-0F766E?style=for-the-badge)
-![Transcriptomics](https://img.shields.io/badge/Transcriptomics-RNA--seq-0891B2?style=for-the-badge)
-![Single Cell](https://img.shields.io/badge/Single--Cell-Analysis-0D9488?style=for-the-badge)
-
-**DATA SCIENCE & ENGINEERING**
-
-![Python](https://img.shields.io/badge/Python-Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-Statistics-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Data-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Modeling-9333EA?style=for-the-badge)
-![ETL](https://img.shields.io/badge/ETL-Data%20Pipelines-475569?style=for-the-badge)
-
-</div>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,postgres,docker,git,github,linux,vscode&perline=8" alt="Python, R, PostgreSQL, Docker, Git, GitHub, Linux and VS Code"/>
-</p>
-
-| Area | Tools / Methods |
+| Capability | How it contributes |
 |---|---|
-| Bioinformatics | Scanpy, Bioconductor, RNA-seq, single-cell analysis |
-| Metagenomics | Kraken2, Bracken, HUMAnN, KEGG, Galaxy |
-| Multi-Omics | Transcriptomics, DNA methylation, cross-omics analysis |
-| Data analysis | Python, R, SQL, pandas, NumPy, statistics |
-| Machine learning | scikit-learn, anomaly detection, model evaluation, SHAP |
-| Data engineering | Apache Airflow, Apache NiFi, ETL, Docker |
-| Visualization | Matplotlib, Plotly, Streamlit |
-| Environmental systems | Industrial utilities, boilers, desalination, water and wastewater treatment |
+| **Systems thinking** | Understanding how components, constraints, and operating conditions interact in complex biological or engineered systems. |
+| **Quantitative reasoning** | Using statistical thinking and data analysis to investigate patterns, compare conditions, and evaluate evidence. |
+| **Biological data analysis** | Working with transcriptomic, single-cell, multi-omics, and metagenomic datasets as I develop deeper bioinformatics expertise. |
+| **Data workflow design** | Organizing data processing into traceable, repeatable stages with attention to quality and consistency. |
+| **Model evaluation** | Assessing assumptions, uncertainty, robustness, and error — not just reporting a model score. |
+| **Engineering interpretation** | Connecting computational results to process context and practical environmental or biological questions. |
+| **Research communication** | Presenting methods, results, limitations, and visual evidence clearly and responsibly. |
 
-## GitHub Analytics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AminMosallanejad339&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight" alt="GitHub profile statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AminMosallanejad339&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AminMosallanejad339&theme=tokyo-night&hide_border=true" width="96%" alt="GitHub contribution activity graph"/>
-</p>
-
-*Analytics are generated by third-party services and may be temporarily unavailable. Language proportions reflect repository code, not research expertise or proficiency.*
-
-## Professional Background
-
-**South Pars Gas Complex | 2007–2024**
-
-17+ years of industrial experience across utility operations, environmental systems, water and wastewater treatment, process monitoring, and troubleshooting.
-
-- **Senior Utility Engineer — Phase 19 | 2017–2024**
-- **Utility Supervisor / Senior Control Room Operator / Senior Field Operator — Phases 6, 7 & 8 | 2007–2017**
-
-Selected systems: industrial boilers (including 185 t/h units), cryogenic nitrogen production, seawater intake, MED-TVC desalination, ion exchange, potable-water and wastewater treatment, Yokogawa DCS, performance testing, HSE, and Permit to Work.
-
-## Education
+## Academic background
 
 - **MSc — Data Science and Business Analytics (Data Engineering)** · Asia Pacific University (APU), Malaysia · 2024–2025 · GPA: 3.7/4.0
 - **MSc — Chemical Engineering (Biotechnology)** · Islamic Azad University, Quchan Branch · 2013–2016 · GPA: 18.14/20
 - **BSc — Chemical Engineering (Petroleum Refining)** · Islamic Azad University, Gachsaran Branch · 1998–2003
-- **Current learning focus:** Bioinformatics, Multi-Omics, and Metagenomics.
+- **Current study direction:** Bioinformatics, with emphasis on Multi-Omics and Metagenomics.
 
-## More Projects
+## Industrial experience
+
+**South Pars Gas Complex · 2007–2024**
+
+- **Senior Utility Engineer — Phase 19 · 2017–2024**
+- **Utility Supervisor / Senior Control Room Operator / Senior Field Operator — Phases 6, 7 & 8 · 2007–2017**
+
+My responsibilities and operating environment covered industrial utility systems, boilers, cryogenic nitrogen production, seawater intake, MED-TVC desalination, ion exchange, potable-water and wastewater treatment, process monitoring, troubleshooting, Yokogawa DCS, HSE, and Permit to Work.
+
+This is the practical engineering foundation behind my interest in environmental microbiology and data-driven analysis of complex systems.
+
+---
+
+## Beyond the featured projects
 
 <details>
-<summary><strong>Bioinformatics, omics & computational research</strong></summary>
+<summary><strong>Bioinformatics and computational biology</strong></summary>
 
 - [GSE10072 — Lung Adenocarcinoma Differential Expression](https://github.com/AminMosallanejad339/GSE10072-Lung-Adenocarcinoma-DE-Analysis)
 - [Krt8 — ADI Sensitivity Analysis](https://github.com/AminMosallanejad339/Krt8-ADI-Sensitivity-Analysis)
@@ -195,7 +197,7 @@ Selected systems: industrial boilers (including 185 t/h units), cryogenic nitrog
 </details>
 
 <details>
-<summary><strong>Environmental & process engineering</strong></summary>
+<summary><strong>Environmental and process engineering</strong></summary>
 
 - [WaterTube Boiler Designer](https://github.com/AminMosallanejad339/WaterTube-Boiler-Designer)
 - [Water Chemistry Analyzer](https://github.com/AminMosallanejad339/Water-Chemistry-Analyzer)
@@ -209,7 +211,7 @@ Selected systems: industrial boilers (including 185 t/h units), cryogenic nitrog
 </details>
 
 <details>
-<summary><strong>Data engineering, automation & infrastructure</strong></summary>
+<summary><strong>Data engineering and automation</strong></summary>
 
 - [NiFi–Airflow Pro](https://github.com/AminMosallanejad339/NiFi-Airflow-Pro)
 - [Airflow–Elastic–MariaDB](https://github.com/AminMosallanejad339/Airflow-Elastic-MariaDB-Pro)
@@ -221,19 +223,20 @@ Selected systems: industrial boilers (including 185 t/h units), cryogenic nitrog
 
 </details>
 
+## Research interests & collaboration
+
+I welcome conversations with research groups, academic supervisors, and interdisciplinary teams working in:
+
+- Multi-omics integration and computational biology.
+- Metagenomics, microbial ecology, and environmental microbiology.
+- Transcriptomics and single-cell analysis.
+- Biological data workflows and reproducible research.
+- Data-driven approaches to environmental and engineered systems.
+
+**I am particularly interested in research opportunities that help me deepen my bioinformatics expertise while bringing a systems-engineering and data-focused perspective to biological questions.**
+
+[Connect on LinkedIn](https://www.linkedin.com/in/amin-mosallanejad) · [Contact by email](mailto:mosallanejadamin1400@gmail.com)
+
 ---
 
-## Collaboration & Opportunities
-
-I am interested in connecting with bioinformatics researchers, computational biology groups, and interdisciplinary teams working on:
-
-- Multi-omics integration and transcriptomics.
-- Environmental and wastewater metagenomics.
-- Microbial ecology and biological data analysis.
-- Reproducible bioinformatics and data engineering workflows.
-
-**Contact:** [LinkedIn](https://www.linkedin.com/in/amin-mosallanejad) · [Email](mailto:mosallanejadamin1400@gmail.com)
-
----
-
-<sub>Research integrity: project findings are reported with their dataset scope, methods, and limitations in the linked repositories. Exploratory analyses should not be interpreted as clinical validation or broad biological conclusions.</sub>
+<sub>Research integrity: project findings are presented within the scope of their datasets and methods. Exploratory analyses are not equivalent to independent validation, clinical evidence, or broad biological conclusions.</sub>
