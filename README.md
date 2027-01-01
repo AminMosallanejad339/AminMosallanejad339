@@ -22,17 +22,19 @@ My route into this field has been shaped by three connected experiences: a found
 
 I am especially interested in research at the intersection of **microbial communities, environmental systems, and multi-omics data**.
 
-## A professional journey — and how each stage contributes
+## Professional Journey
 
 ```mermaid
-flowchart TD
-    A["CHEMICAL ENGINEERING & BIOTECHNOLOGY<br/>Process thinking · Biological foundations"] 
-    --> B["INDUSTRIAL & ENVIRONMENTAL SYSTEMS<br/>17+ years · Utilities · Water & wastewater"]
-    B --> C["DATA SCIENCE & DATA ENGINEERING<br/>Quantitative analysis · Data workflows · Modeling"]
-    C --> D["BIOINFORMATICS — CURRENT DIRECTION<br/>Multi-Omics · Metagenomics · Transcriptomics"]
-    D --> E["LONG-TERM CONTRIBUTION<br/>Reproducible computational biology<br/>Environmental and biomedical research"]
-    style D fill:#123b5d,color:#ffffff,stroke:#38bdf8,stroke-width:2px
-    style E fill:#164e3b,color:#ffffff,stroke:#34d399
+flowchart LR
+    A["CHEMICAL ENGINEERING<br/> & BIOTECHNOLOGY"]
+    --> B["INDUSTRIAL &<br/>ENVIRONMENTAL SYSTEMS"]
+    --> C["DATA SCIENCE &<br/>DATA ENGINEERING"]
+    --> D["BIOINFORMATICS<br/>Multi-Omics · Metagenomics"]
+
+    style A fill:#eaf2f8,stroke:#6b91b5,color:#243447
+    style B fill:#e8f3ef,stroke:#579b7a,color:#243447
+    style C fill:#fff3df,stroke:#d69a43,color:#243447
+    style D fill:#123b5d,stroke:#38bdf8,color:#ffffff,stroke-width:2px
 ```
 
 ### 1 · Engineering foundations
@@ -72,9 +74,20 @@ An exploratory study connecting RNA-seq, DNA methylation, and clinical survival 
 - 22 of 100 adjusted cross-omics PC-pair associations were reported as significant.
 - These findings are exploratory, not clinically validated biomarkers.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AminMosallanejad339/TCGA_LAML_Multiomics/main/docs/figures/kaplan_meier_overall_survival.png" width="82%" alt="TCGA-LAML survival analysis"/>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/AminMosallanejad339/TCGA_LAML_Multiomics/main/docs/figures/kaplan_meier_overall_survival.png" width="100%" alt="TCGA-LAML survival analysis"/>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/AminMosallanejad339/Environmental_Metagenomics_Phase1/main/results/figures/Publication_v2_Fig1_Genus_DotPlot.png" width="100%" alt="Genus-level metagenomics analysis"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><sub>TCGA-LAML · Overall survival</sub></td>
+    <td align="center"><sub>Environmental metagenomics · Genus-level profile</sub></td>
+  </tr>
+</table>
 
 ### 02 · Environmental metagenomics — wastewater microbial communities
 
@@ -88,9 +101,7 @@ A pilot investigation of microbial community composition and functional potentia
 - The workflow includes taxonomic profiling and functional analysis.
 - The current sample scope does not support broad system-wide conclusions.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AminMosallanejad339/Environmental_Metagenomics_Phase1/main/results/figures/Publication_v2_Fig1_Genus_DotPlot.png" width="82%" alt="Genus-level metagenomics analysis"/>
-</p>
+
 
 ### 03 · Single-cell transcriptomics — Bacillus subtilis
 
@@ -105,7 +116,9 @@ A computational study of bacterial transcriptional heterogeneity, including the 
 - Minimum pairwise Jaccard similarity reported: 0.9922.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics/main/figures/M14_UMAP_leiden.png" width="82%" alt="Bacillus subtilis single-cell UMAP"/>
+  <img src="https://raw.githubusercontent.com/AminMosallanejad339/Bacillus-subtilis-Single-Cell-Transcriptomics/main/figures/M14_UMAP_leiden.png" width="68%" alt="Bacillus subtilis single-cell UMAP"/>
+  <br/>
+  <sub>Bacillus subtilis · Single-cell UMAP</sub>
 </p>
 
 ### 04 · Biomedical evidence organization — LungBioAI
